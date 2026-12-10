@@ -1,0 +1,16 @@
+{
+  "id": "languagelessons",
+  "name": "Language Lessons",
+  "category": "Reference",
+  "description": "Lessons for Korean speakers learning English, and English speakers learning French: each lesson covers reading, writing, listening and speaking in five short parts, with an optional weekly plan. Draft lessons, not yet checked. Fixed rules only.",
+  "icon": "translate",
+  "color": "#2E7D6B",
+  "store": {
+    "type": "sqflite",
+    "namespace": "isan_languagelessons"
+  },
+  "seedVersion": "2026-12-09.languagelessons.2",
+  "durableSettings": [
+    "langlearnHistoryExampleHidden"
+  ]
+}

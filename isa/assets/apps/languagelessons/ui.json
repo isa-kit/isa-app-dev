@@ -1,0 +1,3477 @@
+{
+  "app": {
+    "languages": [
+      "en",
+      "ko",
+      "fr"
+    ],
+    "translatable": true,
+    "appDataTools": true,
+    "title": {
+      "en": "Language Lessons (Draft)",
+      "ko": "언어 수업 (초안)",
+      "fr": "Leçons de langue (Brouillon)"
+    },
+    "primaryColor": "#2E7D6B",
+    "maxContentWidth": 780,
+    "theme": "minimal",
+    "sync": {
+      "pocketbase": false,
+      "drive": false,
+      "room": false,
+      "mesh": false
+    },
+    "intro": {
+      "purpose": {
+        "en": "Language Lessons offers branching five-part lessons (rule, steps, example, drill, repeat) across four skills (read, write, listen stand-in, speak stand-in) for Korean to English and English to French. Nothing locks, a lesson is not a day, streak is a suggestion never a rule, and an optional weekly plan can be dropped anytime with Undo. Every lesson and Korean wording is marked DRAFT, not checked. Fixed rules only — no AI features, nothing sent anywhere.",
+        "ko": "언어 수업은 한국어→영어와 영어→프랑스어 두 언어 쌍을 읽기·쓰기·듣기(자리 표시)·말하기(자리 표시) 4영역과 5단계(규칙·단계·상황 예시·연습·복습)로 배우는 초안 앱입니다. 잠기는 수업은 없으며, 연속 일수는 참고용 응원일 뿐 규칙이 아닙니다. 주간 계획은 원할 때만 켜고 되돌리기(Undo)로 끌 수 있습니다. 모든 수업과 한국어 문구는 아직 검수 전 초안(DRAFT, not checked)입니다. 고정 규칙 기반이며 AI 기능과 외부 전송이 없습니다.",
+        "fr": "Leçons de langue propose des leçons en cinq parties (règle, étapes, exemple, exercice, révision) sur quatre compétences (lire, écrire, écouter en attente, parler en attente) pour coréen → anglais et anglais → français. Rien ne se bloque, la série reste une suggestion et le programme hebdomadaire est facultatif avec Annuler. Chaque leçon et le texte coréen sont marqués DRAFT, not checked. Règles fixes uniquement — aucune IA."
+      },
+      "tour": [
+        {
+          "nav": "today",
+          "label": {
+            "en": "Today",
+            "ko": "오늘",
+            "fr": "Aujourd'hui"
+          },
+          "note": {
+            "en": "Begin here starts today's lesson, with More on offer, Lessons, and your optional Plan below.",
+            "ko": "여기에서 시작 카드로 오늘의 수업을 바로 열고, 아래에서 제안·수업·선택 계획을 봅니다.",
+            "fr": "Commencez ici lance la leçon du jour, avec propositions, leçons et programme en dessous."
+          }
+        },
+        {
+          "nav": "map",
+          "label": {
+            "en": "Map",
+            "ko": "지도",
+            "fr": "Carte"
+          },
+          "note": {
+            "en": "Switch between Korean → English and English → French, search, and open any branch.",
+            "ko": "한국어→영어와 영어→프랑스어를 전환하고, 검색해서 원하는 갈래를 여세요.",
+            "fr": "Changez de paire, cherchez et ouvrez n'importe quelle branche."
+          }
+        },
+        {
+          "nav": "plan",
+          "label": {
+            "en": "Plan",
+            "ko": "계획",
+            "fr": "Programme"
+          },
+          "note": {
+            "en": "Optional weekly view. Drop plan anytime with Undo; skipping a day moves nothing.",
+            "ko": "선택 주간 계획입니다. 언제든 계획을 끄고 되돌릴 수 있으며 하루 쉬어도 밀리지 않습니다.",
+            "fr": "Vue hebdomadaire facultative. Retirer le programme reste annulable."
+          }
+        },
+        {
+          "nav": "history",
+          "label": {
+            "en": "History",
+            "ko": "기록",
+            "fr": "Historique"
+          },
+          "note": {
+            "en": "See finished lessons and Clear my history with Undo.",
+            "ko": "완료한 수업을 확인하고 기록 비우기 후 되돌릴 수 있습니다.",
+            "fr": "Consultez les leçons terminées ou effacez l'historique avec Annuler."
+          }
+        },
+        {
+          "nav": "settings",
+          "label": {
+            "en": "Settings",
+            "ko": "설정",
+            "fr": "Réglages"
+          },
+          "note": {
+            "en": "Change pair or level, Start over to First time, or read About.",
+            "ko": "언어 쌍과 수준을 바꾸거나 처음 안내로 다시 시작하고 앱 소개를 봅니다.",
+            "fr": "Réglez la paire et le niveau, recommencez au début ou lisez À propos."
+          }
+        }
+      ]
+    }
+  },
+  "nav": [
+    {
+      "id": "today",
+      "label": {
+        "en": "Today",
+        "ko": "오늘",
+        "fr": "Aujourd'hui"
+      },
+      "icon": "today",
+      "screen": "today"
+    },
+    {
+      "id": "map",
+      "label": {
+        "en": "Map",
+        "ko": "지도",
+        "fr": "Carte"
+      },
+      "icon": "account_tree",
+      "screen": "map"
+    },
+    {
+      "id": "plan",
+      "label": {
+        "en": "Plan",
+        "ko": "계획",
+        "fr": "Programme"
+      },
+      "icon": "calendar_month",
+      "screen": "plan"
+    },
+    {
+      "id": "history",
+      "label": {
+        "en": "History",
+        "ko": "기록",
+        "fr": "Historique"
+      },
+      "icon": "history",
+      "screen": "history"
+    },
+    {
+      "id": "settings",
+      "label": {
+        "en": "Settings",
+        "ko": "설정",
+        "fr": "Réglages"
+      },
+      "icon": "settings",
+      "screen": "settings"
+    }
+  ],
+  "screens": {
+    "first_visit": {
+      "title": {
+        "en": "First time",
+        "ko": "처음 안내",
+        "fr": "Premier pas"
+      },
+      "header": {
+        "type": "row",
+        "spacing": 8,
+        "children": [
+          {
+            "type": "backbutton",
+            "label": {
+              "en": "Today",
+              "ko": "오늘",
+              "fr": "Aujourd'hui"
+            },
+            "action": {
+              "fn": "goto",
+              "args": {
+                "screen": "today"
+              }
+            }
+          },
+          {
+            "type": "text",
+            "style": "subtitle",
+            "weight": "bold",
+            "value": {
+              "en": "First time setup",
+              "ko": "처음 안내 · 초안",
+              "fr": "Premier pas"
+            }
+          }
+        ]
+      },
+      "body": {
+        "type": "column",
+        "scroll": true,
+        "spacing": 12,
+        "children": [
+          {
+            "type": "card",
+            "background": "#f8f1e4",
+            "radius": 16,
+            "padding": 16,
+            "child": {
+              "type": "column",
+              "spacing": 12,
+              "children": [
+                {
+                  "type": "header",
+                  "size": "compact",
+                  "accent": "#2E7D6B",
+                  "icon": "translate",
+                  "eyebrow": {
+                    "en": "PICK YOUR PAIR",
+                    "ko": "언어 쌍 선택 · 초안",
+                    "fr": "CHOISIR LA PAIRE"
+                  },
+                  "title": {
+                    "en": "Korean → English first, English → French second",
+                    "ko": "한국어 → 영어 또는 영어 → 프랑스어를 고르세요 (초안)",
+                    "fr": "Coréen → Anglais ou Anglais → Français"
+                  }
+                },
+                {
+                  "type": "pick",
+                  "variant": "segmented",
+                  "table": "prefs",
+                  "rowId": "user",
+                  "column": "pair",
+                  "label": {
+                    "en": "Language pair",
+                    "ko": "언어 쌍",
+                    "fr": "Paire de langues"
+                  },
+                  "color": "#FFFFFF",
+                  "textColor": "#16181C",
+                  "borderColor": "#DCDFE4",
+                  "selectedColor": "#2E7D6B",
+                  "selectedTextColor": "#FFFFFF",
+                  "darkColor": "#181B20",
+                  "darkTextColor": "#ECEEF1",
+                  "darkBorderColor": "#2C3038",
+                  "darkSelectedColor": "#5CD6BC",
+                  "darkSelectedTextColor": "#0E1B18",
+                  "options": [
+                    {
+                      "value": "ko-en",
+                      "label": {
+                        "en": "Korean → English",
+                        "ko": "한국어 → English",
+                        "fr": "Coréen → Anglais"
+                      },
+                      "action": {
+                        "fn": "setSetting",
+                        "args": {
+                          "key": "activePair",
+                          "value": "ko-en"
+                        }
+                      }
+                    },
+                    {
+                      "value": "en-fr",
+                      "label": {
+                        "en": "English → French",
+                        "ko": "English → Français",
+                        "fr": "Anglais → Français"
+                      },
+                      "action": {
+                        "fn": "setSetting",
+                        "args": {
+                          "key": "activePair",
+                          "value": "en-fr"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            "darkBackground": "#26201a"
+          },
+          {
+            "type": "card",
+            "background": "#e3ebf5",
+            "radius": 16,
+            "padding": 16,
+            "child": {
+              "type": "column",
+              "spacing": 12,
+              "children": [
+                {
+                  "type": "header",
+                  "size": "compact",
+                  "accent": "#2E7D6B",
+                  "icon": "tune",
+                  "eyebrow": {
+                    "en": "STATE YOUR LEVEL",
+                    "ko": "수준 고르기 · 초안",
+                    "fr": "VOTRE NIVEAU"
+                  },
+                  "title": {
+                    "en": "Pick a starting level, or take the 5-item check below",
+                    "ko": "수준을 바로 고르거나 아래 5문항 확인을 해보세요",
+                    "fr": "Indiquez votre niveau ou essayez le test de 5 questions"
+                  }
+                },
+                {
+                  "type": "pick",
+                  "variant": "segmented",
+                  "table": "prefs",
+                  "rowId": "user",
+                  "column": "level",
+                  "label": {
+                    "en": "Level",
+                    "ko": "수준",
+                    "fr": "Niveau"
+                  },
+                  "color": "#FFFFFF",
+                  "textColor": "#16181C",
+                  "borderColor": "#DCDFE4",
+                  "selectedColor": "#2E7D6B",
+                  "selectedTextColor": "#FFFFFF",
+                  "darkColor": "#181B20",
+                  "darkTextColor": "#ECEEF1",
+                  "darkBorderColor": "#2C3038",
+                  "darkSelectedColor": "#5CD6BC",
+                  "darkSelectedTextColor": "#0E1B18",
+                  "options": [
+                    {
+                      "value": "starter",
+                      "label": {
+                        "en": "Just starting",
+                        "ko": "처음 시작",
+                        "fr": "Débutant"
+                      }
+                    },
+                    {
+                      "value": "some",
+                      "label": {
+                        "en": "Know a little",
+                        "ko": "조금 알아요",
+                        "fr": "Quelques bases"
+                      }
+                    },
+                    {
+                      "value": "comfortable",
+                      "label": {
+                        "en": "Comfortable",
+                        "ko": "편한 편이에요",
+                        "fr": "À l'aise"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "style": "caption",
+                  "value": {
+                    "en": "Nothing locks either way — every lesson stays open anytime.",
+                    "ko": "어느 쪽을 골라도 잠기는 수업은 없습니다 (한국어 문구 초안 · DRAFT, not checked).",
+                    "fr": "Rien ne se bloque — chaque leçon reste ouverte à tout moment."
+                  }
+                }
+              ]
+            },
+            "darkBackground": "#1a2330"
+          },
+          {
+            "type": "card",
+            "background": "#d8eadb",
+            "radius": 16,
+            "padding": 16,
+            "child": {
+              "type": "column",
+              "spacing": 12,
+              "children": [
+                {
+                  "type": "header",
+                  "size": "compact",
+                  "accent": "#2E7D6B",
+                  "icon": "help_outline",
+                  "eyebrow": {
+                    "en": "SHORT 5-ITEM CHECK · DRAFT",
+                    "ko": "짧은 5문항 확인 · 초안",
+                    "fr": "TEST DE 5 QUESTIONS · BROUILLON"
+                  },
+                  "title": {
+                    "en": "Tap an answer on any of the 5 sample items",
+                    "ko": "5개 초안 문항에서 알맞은 답을 골라 보세요",
+                    "fr": "Choisissez une réponse sur ces 5 éléments provisoires"
+                  }
+                },
+                {
+                  "type": "cards",
+                  "showIf": {
+                    "table": "prefs",
+                    "id": "user",
+                    "column": "pair",
+                    "equals": "ko-en"
+                  },
+                  "table": "placement_checks",
+                  "filter": {
+                    "column": "pair",
+                    "value": "ko-en"
+                  },
+                  "sortBy": "itemOrder",
+                  "sortDir": "asc",
+                  "title": "prompt",
+                  "subtitle": "choicesLine",
+                  "expandChevron": true,
+                  "expandFields": [
+                    {
+                      "column": "answerNote",
+                      "label": {
+                        "en": "Check note",
+                        "ko": "풀이 메모",
+                        "fr": "Note"
+                      }
+                    }
+                  ],
+                  "tags": [
+                    {
+                      "column": "picked",
+                      "colors": {}
+                    },
+                    {
+                      "column": "draftStatus",
+                      "colors": {
+                        "DRAFT, not checked": "amber"
+                      }
+                    }
+                  ],
+                  "swipeActions": [],
+                  "builtinDelete": false,
+                  "cardActions": [
+                    {
+                      "icon": "list",
+                      "label": {
+                        "en": "Pick option A",
+                        "ko": "A 고르기",
+                        "fr": "Option A"
+                      },
+                      "action": {
+                        "fn": "setField",
+                        "args": {
+                          "table": "placement_checks",
+                          "column": "picked",
+                          "value": "A"
+                        }
+                      }
+                    },
+                    {
+                      "icon": "format_list_bulleted",
+                      "label": {
+                        "en": "Pick option B",
+                        "ko": "B 고르기",
+                        "fr": "Option B"
+                      },
+                      "action": {
+                        "fn": "setField",
+                        "args": {
+                          "table": "placement_checks",
+                          "column": "picked",
+                          "value": "B"
+                        }
+                      }
+                    }
+                  ],
+                  "action": {
+                    "fn": "editRow",
+                    "args": {
+                      "table": "placement_checks"
+                    }
+                  }
+                },
+                {
+                  "type": "cards",
+                  "showIf": {
+                    "table": "prefs",
+                    "id": "user",
+                    "column": "pair",
+                    "equals": "en-fr"
+                  },
+                  "table": "placement_checks",
+                  "filter": {
+                    "column": "pair",
+                    "value": "en-fr"
+                  },
+                  "sortBy": "itemOrder",
+                  "sortDir": "asc",
+                  "title": "prompt",
+                  "subtitle": "choicesLine",
+                  "expandChevron": true,
+                  "expandFields": [
+                    {
+                      "column": "answerNote",
+                      "label": {
+                        "en": "Check note",
+                        "ko": "풀이 메모",
+                        "fr": "Note"
+                      }
+                    }
+                  ],
+                  "tags": [
+                    {
+                      "column": "picked",
+                      "colors": {}
+                    },
+                    {
+                      "column": "draftStatus",
+                      "colors": {
+                        "DRAFT, not checked": "amber"
+                      }
+                    }
+                  ],
+                  "swipeActions": [],
+                  "builtinDelete": false,
+                  "cardActions": [
+                    {
+                      "icon": "list",
+                      "label": {
+                        "en": "Pick option A",
+                        "ko": "A 고르기",
+                        "fr": "Option A"
+                      },
+                      "action": {
+                        "fn": "setField",
+                        "args": {
+                          "table": "placement_checks",
+                          "column": "picked",
+                          "value": "A"
+                        }
+                      }
+                    },
+                    {
+                      "icon": "format_list_bulleted",
+                      "label": {
+                        "en": "Pick option B",
+                        "ko": "B 고르기",
+                        "fr": "Option B"
+                      },
+                      "action": {
+                        "fn": "setField",
+                        "args": {
+                          "table": "placement_checks",
+                          "column": "picked",
+                          "value": "B"
+                        }
+                      }
+                    }
+                  ],
+                  "action": {
+                    "fn": "editRow",
+                    "args": {
+                      "table": "placement_checks"
+                    }
+                  }
+                },
+                {
+                  "type": "row",
+                  "wrap": true,
+                  "spacing": 8,
+                  "children": [
+                    {
+                      "type": "button",
+                      "label": {
+                        "en": "Go to Today",
+                        "ko": "오늘 화면으로",
+                        "fr": "Aller à Aujourd'hui"
+                      },
+                      "icon": "play_arrow",
+                      "variant": "filled",
+                      "color": "#2E7D6B",
+                      "textColor": "#FFFFFF",
+                      "darkColor": "#5CD6BC",
+                      "darkTextColor": "#0E1B18",
+                      "action": {
+                        "chain": [
+                          {
+                            "fn": "setField",
+                            "args": {
+                              "table": "prefs",
+                              "id": "user",
+                              "column": "firstVisitDone",
+                              "value": true
+                            }
+                          },
+                          {
+                            "fn": "goto",
+                            "args": {
+                              "screen": "today"
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "button",
+                      "label": {
+                        "en": "Browse lessons map",
+                        "ko": "수업 지도 보기",
+                        "fr": "Voir la carte"
+                      },
+                      "icon": "account_tree",
+                      "variant": "outlined",
+                      "color": "#FFFFFF",
+                      "textColor": "#16181C",
+                      "borderColor": "#DCDFE4",
+                      "darkColor": "#181B20",
+                      "darkTextColor": "#ECEEF1",
+                      "darkBorderColor": "#2C3038",
+                      "action": {
+                        "chain": [
+                          {
+                            "fn": "setField",
+                            "args": {
+                              "table": "prefs",
+                              "id": "user",
+                              "column": "firstVisitDone",
+                              "value": true
+                            }
+                          },
+                          {
+                            "fn": "goto",
+                            "args": {
+                              "screen": "map"
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            "darkBackground": "#1a2a1e"
+          }
+        ]
+      }
+    },
+    "today": {
+      "title": {
+        "en": "Today",
+        "ko": "오늘",
+        "fr": "Aujourd'hui"
+      },
+      "body": {
+        "type": "column",
+        "scroll": true,
+        "spacing": 12,
+        "children": [
+          {
+            "type": "card",
+            "background": "#16181c",
+            "radius": 16,
+            "padding": 16,
+            "child": {
+              "type": "column",
+              "spacing": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "style": "eyebrow",
+                  "color": "#A3A9B4",
+                  "value": {
+                    "en": "BEGIN HERE · DRAFT, NOT CHECKED",
+                    "ko": "여기에서 시작 · 초안 (DRAFT, not checked)",
+                    "fr": "COMMENCEZ ICI · DRAFT, NOT CHECKED"
+                  }
+                },
+                {
+                  "type": "text",
+                  "showIf": {
+                    "table": "prefs",
+                    "id": "user",
+                    "column": "pair",
+                    "equals": "ko-en"
+                  },
+                  "style": "title",
+                  "weight": "bold",
+                  "color": "#FFFFFF",
+                  "value": {
+                    "en": "Korean → English · 1. Greetings (DRAFT)",
+                    "ko": "한국어 → English · 1. 처음 만날 때 인사하기 (초안)",
+                    "fr": "Coréen → Anglais · 1. Salutations (Brouillon)"
+                  }
+                },
+                {
+                  "type": "text",
+                  "showIf": {
+                    "table": "prefs",
+                    "id": "user",
+                    "column": "pair",
+                    "equals": "en-fr"
+                  },
+                  "style": "title",
+                  "weight": "bold",
+                  "color": "#FFFFFF",
+                  "value": {
+                    "en": "English → French · 1. Greetings & polite hellos (DRAFT)",
+                    "ko": "English → Français · 1. 인사하기 (초안)",
+                    "fr": "Anglais → Français · 1. Bonjour et politesses (Brouillon)"
+                  }
+                },
+                {
+                  "type": "text",
+                  "style": "caption",
+                  "color": "#D0D4DC",
+                  "value": {
+                    "en": "5 parts · Streak is a suggestion, never a rule. Skipping a day never blocks anything. Korean wording is draft, not yet checked.",
+                    "ko": "5단계 · 연속 일수는 참고용 응원일 뿐 규칙이 아닙니다. 하루 쉬어도 아무것도 잠기지 않아요. (한국어 표현 검수 전 초안)",
+                    "fr": "5 parties · La série reste une suggestion, jamais une règle. Sauter un jour ne bloque rien."
+                  }
+                },
+                {
+                  "type": "row",
+                  "wrap": true,
+                  "spacing": 8,
+                  "runSpacing": 8,
+                  "children": [
+                    {
+                      "type": "button",
+                      "showIf": {
+                        "table": "prefs",
+                        "id": "user",
+                        "column": "pair",
+                        "equals": "ko-en"
+                      },
+                      "label": {
+                        "en": "Start today's lesson",
+                        "ko": "오늘 수업 시작하기",
+                        "fr": "Commencer la leçon du jour"
+                      },
+                      "icon": "play_arrow",
+                      "variant": "filled",
+                      "color": "#2E7D6B",
+                      "textColor": "#FFFFFF",
+                      "darkColor": "#5CD6BC",
+                      "darkTextColor": "#0E1B18",
+                      "action": {
+                        "chain": [
+                          {
+                            "fn": "selectRow",
+                            "args": {
+                              "table": "lessons",
+                              "id": "ko-en-01-greetings"
+                            }
+                          },
+                          {
+                            "fn": "goto",
+                            "args": {
+                              "screen": "lesson"
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "button",
+                      "showIf": {
+                        "table": "prefs",
+                        "id": "user",
+                        "column": "pair",
+                        "equals": "en-fr"
+                      },
+                      "label": {
+                        "en": "Start today's lesson",
+                        "ko": "오늘 수업 시작하기",
+                        "fr": "Commencer la leçon du jour"
+                      },
+                      "icon": "play_arrow",
+                      "variant": "filled",
+                      "color": "#2E7D6B",
+                      "textColor": "#FFFFFF",
+                      "darkColor": "#5CD6BC",
+                      "darkTextColor": "#0E1B18",
+                      "action": {
+                        "chain": [
+                          {
+                            "fn": "selectRow",
+                            "args": {
+                              "table": "lessons",
+                              "id": "en-fr-01-greetings"
+                            }
+                          },
+                          {
+                            "fn": "goto",
+                            "args": {
+                              "screen": "lesson"
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "button",
+                      "label": {
+                        "en": "First time",
+                        "ko": "처음 안내",
+                        "fr": "Premier pas"
+                      },
+                      "icon": "explore",
+                      "variant": "outlined",
+                      "color": "#FFFFFF",
+                      "textColor": "#16181C",
+                      "borderColor": "#DCDFE4",
+                      "darkColor": "#181B20",
+                      "darkTextColor": "#ECEEF1",
+                      "darkBorderColor": "#2C3038",
+                      "action": {
+                        "fn": "goto",
+                        "args": {
+                          "screen": "first_visit"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "type": "card",
+            "background": "#f8f1e4",
+            "radius": 16,
+            "padding": 16,
+            "child": {
+              "type": "column",
+              "spacing": 8,
+              "children": [
+                {
+                  "type": "header",
+                  "size": "compact",
+                  "accent": "#2E7D6B",
+                  "icon": "auto_stories",
+                  "eyebrow": {
+                    "en": "MORE ON OFFER",
+                    "ko": "더 골라 보기 · 초안",
+                    "fr": "AU CHOIX"
+                  },
+                  "title": {
+                    "en": "Calm offers — take one or skip today",
+                    "ko": "원하는 것만 하거나 건너뛰세요",
+                    "fr": "Prenez-en une ou passez aujourd'hui"
+                  },
+                  "actions": [
+                    {
+                      "type": "button",
+                      "label": {
+                        "en": "History",
+                        "ko": "기록",
+                        "fr": "Historique"
+                      },
+                      "icon": "history",
+                      "variant": "outlined",
+                      "color": "#FFFFFF",
+                      "textColor": "#16181C",
+                      "borderColor": "#DCDFE4",
+                      "darkColor": "#181B20",
+                      "darkTextColor": "#ECEEF1",
+                      "darkBorderColor": "#2C3038",
+                      "action": {
+                        "fn": "goto",
+                        "args": {
+                          "screen": "history"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "spacing": 8,
+                  "children": [
+                    {
+                      "type": "stat",
+                      "table": "prefs",
+                      "agg": "max",
+                      "valueColumn": "daysInARow",
+                      "unit": "days",
+                      "label": {
+                        "en": "Suggestion only",
+                        "ko": "참고용 연속 일수",
+                        "fr": "Suggestion"
+                      }
+                    },
+                    {
+                      "type": "stat",
+                      "table": "prefs",
+                      "agg": "max",
+                      "valueColumn": "daysThisWeek",
+                      "unit": "days",
+                      "label": {
+                        "en": "This week",
+                        "ko": "이번 주",
+                        "fr": "Cette semaine"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "cards",
+                  "showIf": {
+                    "table": "prefs",
+                    "id": "user",
+                    "column": "pair",
+                    "equals": "ko-en"
+                  },
+                  "table": "today_cards",
+                  "filter": [
+                    {
+                      "column": "pair",
+                      "value": "ko-en"
+                    },
+                    {
+                      "column": "status",
+                      "value": "open"
+                    }
+                  ],
+                  "title": "title",
+                  "subtitle": "subtitle",
+                  "density": "row",
+                  "tags": [
+                    {
+                      "column": "streakNote",
+                      "colors": {}
+                    },
+                    {
+                      "column": "draftStatus",
+                      "colors": {
+                        "DRAFT, not checked": "amber"
+                      }
+                    }
+                  ],
+                  "swipeActions": [],
+                  "builtinDelete": false,
+                  "emptyTitle": {
+                    "en": "No offers open right now",
+                    "ko": "오늘 고른 제안이 없어요",
+                    "fr": "Aucune offre affichée"
+                  },
+                  "emptyText": {
+                    "en": "Skipping is normal. Pick any lesson on the Map anytime.",
+                    "ko": "건너뛰어도 괜찮아요. 지도에서 언제든 수업을 열 수 있어요.",
+                    "fr": "Passer est normal. Ouvrez n'importe quelle leçon sur la carte."
+                  },
+                  "emptyAction": {
+                    "fn": "goto",
+                    "args": {
+                      "screen": "map"
+                    }
+                  },
+                  "emptyActionLabel": {
+                    "en": "Open Lessons map",
+                    "ko": "수업 지도 열기",
+                    "fr": "Ouvrir la carte"
+                  },
+                  "emptyActionIcon": "account_tree",
+                  "cardActions": [
+                    {
+                      "icon": "close",
+                      "label": {
+                        "en": "Not today",
+                        "ko": "오늘은 패스",
+                        "fr": "Pas aujourd'hui"
+                      },
+                      "action": {
+                        "fn": "setField",
+                        "args": {
+                          "table": "today_cards",
+                          "column": "status",
+                          "value": "skipped"
+                        }
+                      }
+                    }
+                  ],
+                  "action": {
+                    "chain": [
+                      {
+                        "fn": "selectRow",
+                        "args": {
+                          "table": "lessons",
+                          "idColumn": "lessonRef"
+                        }
+                      },
+                      {
+                        "fn": "goto",
+                        "args": {
+                          "screen": "lesson"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "cards",
+                  "showIf": {
+                    "table": "prefs",
+                    "id": "user",
+                    "column": "pair",
+                    "equals": "en-fr"
+                  },
+                  "table": "today_cards",
+                  "filter": [
+                    {
+                      "column": "pair",
+                      "value": "en-fr"
+                    },
+                    {
+                      "column": "status",
+                      "value": "open"
+                    }
+                  ],
+                  "title": "title",
+                  "subtitle": "subtitle",
+                  "density": "row",
+                  "tags": [
+                    {
+                      "column": "streakNote",
+                      "colors": {}
+                    },
+                    {
+                      "column": "draftStatus",
+                      "colors": {
+                        "DRAFT, not checked": "amber"
+                      }
+                    }
+                  ],
+                  "swipeActions": [],
+                  "builtinDelete": false,
+                  "emptyTitle": {
+                    "en": "No offers open right now",
+                    "ko": "오늘 고른 제안이 없어요",
+                    "fr": "Aucune offre affichée"
+                  },
+                  "emptyText": {
+                    "en": "Skipping is normal. Pick any lesson on the Map anytime.",
+                    "ko": "건너뛰어도 괜찮아요. 지도에서 언제든 수업을 열 수 있어요.",
+                    "fr": "Passer est normal. Ouvrez n'importe quelle leçon sur la carte."
+                  },
+                  "emptyAction": {
+                    "fn": "goto",
+                    "args": {
+                      "screen": "map"
+                    }
+                  },
+                  "emptyActionLabel": {
+                    "en": "Open Lessons map",
+                    "ko": "수업 지도 열기",
+                    "fr": "Ouvrir la carte"
+                  },
+                  "emptyActionIcon": "account_tree",
+                  "cardActions": [
+                    {
+                      "icon": "close",
+                      "label": {
+                        "en": "Not today",
+                        "ko": "오늘은 패스",
+                        "fr": "Pas aujourd'hui"
+                      },
+                      "action": {
+                        "fn": "setField",
+                        "args": {
+                          "table": "today_cards",
+                          "column": "status",
+                          "value": "skipped"
+                        }
+                      }
+                    }
+                  ],
+                  "action": {
+                    "chain": [
+                      {
+                        "fn": "selectRow",
+                        "args": {
+                          "table": "lessons",
+                          "idColumn": "lessonRef"
+                        }
+                      },
+                      {
+                        "fn": "goto",
+                        "args": {
+                          "screen": "lesson"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "darkBackground": "#26201a"
+          },
+          {
+            "type": "card",
+            "background": "#e3ebf5",
+            "radius": 16,
+            "padding": 16,
+            "child": {
+              "type": "column",
+              "spacing": 8,
+              "children": [
+                {
+                  "type": "header",
+                  "size": "compact",
+                  "accent": "#2E7D6B",
+                  "icon": "account_tree",
+                  "eyebrow": {
+                    "en": "LESSONS",
+                    "ko": "수업 묶음 · 초안",
+                    "fr": "LEÇONS"
+                  },
+                  "title": {
+                    "en": "Grouped tiles — every branch stays unlocked",
+                    "ko": "갈래별 수업 타일 — 모든 수업이 열려 있어요",
+                    "fr": "Tuiles groupées — toutes les branches ouvertes"
+                  },
+                  "actions": [
+                    {
+                      "type": "button",
+                      "label": {
+                        "en": "Lessons map",
+                        "ko": "수업 지도",
+                        "fr": "Carte"
+                      },
+                      "icon": "map",
+                      "variant": "outlined",
+                      "color": "#FFFFFF",
+                      "textColor": "#16181C",
+                      "borderColor": "#DCDFE4",
+                      "darkColor": "#181B20",
+                      "darkTextColor": "#ECEEF1",
+                      "darkBorderColor": "#2C3038",
+                      "action": {
+                        "fn": "goto",
+                        "args": {
+                          "screen": "map"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "cards",
+                  "showIf": {
+                    "table": "prefs",
+                    "id": "user",
+                    "column": "pair",
+                    "equals": "ko-en"
+                  },
+                  "table": "lessons",
+                  "filter": {
+                    "column": "pair",
+                    "value": "ko-en"
+                  },
+                  "groupBy": "branch",
+                  "sortBy": "sortOrder",
+                  "sortDir": "asc",
+                  "title": "title",
+                  "subtitle": "subtitle",
+                  "density": "row",
+                  "tags": [
+                    {
+                      "column": "draftStatus",
+                      "colors": {
+                        "DRAFT, not checked": "amber"
+                      }
+                    }
+                  ],
+                  "swipeActions": [],
+                  "builtinDelete": false,
+                  "action": {
+                    "chain": [
+                      {
+                        "fn": "selectRow",
+                        "args": {
+                          "table": "lessons"
+                        }
+                      },
+                      {
+                        "fn": "goto",
+                        "args": {
+                          "screen": "lesson"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "cards",
+                  "showIf": {
+                    "table": "prefs",
+                    "id": "user",
+                    "column": "pair",
+                    "equals": "en-fr"
+                  },
+                  "table": "lessons",
+                  "filter": {
+                    "column": "pair",
+                    "value": "en-fr"
+                  },
+                  "groupBy": "branch",
+                  "sortBy": "sortOrder",
+                  "sortDir": "asc",
+                  "title": "title",
+                  "subtitle": "subtitle",
+                  "density": "row",
+                  "tags": [
+                    {
+                      "column": "draftStatus",
+                      "colors": {
+                        "DRAFT, not checked": "amber"
+                      }
+                    }
+                  ],
+                  "swipeActions": [],
+                  "builtinDelete": false,
+                  "action": {
+                    "chain": [
+                      {
+                        "fn": "selectRow",
+                        "args": {
+                          "table": "lessons"
+                        }
+                      },
+                      {
+                        "fn": "goto",
+                        "args": {
+                          "screen": "lesson"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "darkBackground": "#1a2330"
+          },
+          {
+            "type": "card",
+            "background": "#d8eadb",
+            "radius": 16,
+            "padding": 16,
+            "child": {
+              "type": "column",
+              "spacing": 8,
+              "children": [
+                {
+                  "type": "header",
+                  "size": "compact",
+                  "accent": "#2E7D6B",
+                  "icon": "calendar_month",
+                  "eyebrow": {
+                    "en": "PLAN",
+                    "ko": "선택 계획 · 초안",
+                    "fr": "PROGRAMME"
+                  },
+                  "title": {
+                    "en": "Optional weekly rhythm",
+                    "ko": "원할 때만 쓰는 주간 계획",
+                    "fr": "Rythme hebdomadaire facultatif"
+                  },
+                  "actions": [
+                    {
+                      "type": "button",
+                      "label": {
+                        "en": "Open plan",
+                        "ko": "계획 열기",
+                        "fr": "Ouvrir le programme"
+                      },
+                      "icon": "calendar_month",
+                      "variant": "outlined",
+                      "color": "#FFFFFF",
+                      "textColor": "#16181C",
+                      "borderColor": "#DCDFE4",
+                      "darkColor": "#181B20",
+                      "darkTextColor": "#ECEEF1",
+                      "darkBorderColor": "#2C3038",
+                      "action": {
+                        "fn": "goto",
+                        "args": {
+                          "screen": "plan"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "showIf": {
+                    "table": "prefs",
+                    "id": "user",
+                    "column": "planDropped",
+                    "equals": true
+                  },
+                  "style": "body",
+                  "value": {
+                    "en": "No active plan — following no plan is normal. Pick any lesson anytime.",
+                    "ko": "켜 둔 계획이 없어요. 계획 없이 원하는 수업을 골라 배워도 괜찮아요.",
+                    "fr": "Aucun programme actif — apprendre sans programme est tout à fait normal."
+                  }
+                },
+                {
+                  "type": "cards",
+                  "showIf": {
+                    "table": "prefs",
+                    "id": "user",
+                    "column": "planDropped",
+                    "equals": false
+                  },
+                  "table": "plan_days",
+                  "limit": 3,
+                  "sortBy": "date",
+                  "sortDir": "asc",
+                  "title": "dayLabel",
+                  "subtitle": "lessonTitle",
+                  "density": "row",
+                  "tags": [
+                    {
+                      "column": "status",
+                      "colors": {
+                        "done": "green",
+                        "planned": "blue",
+                        "skipped": "grey"
+                      }
+                    },
+                    {
+                      "column": "draftStatus",
+                      "colors": {
+                        "DRAFT, not checked": "amber"
+                      }
+                    }
+                  ],
+                  "swipeActions": [],
+                  "builtinDelete": false,
+                  "action": {
+                    "fn": "goto",
+                    "args": {
+                      "screen": "plan"
+                    }
+                  }
+                }
+              ]
+            },
+            "darkBackground": "#1a2a1e"
+          }
+        ]
+      }
+    },
+    "lesson": {
+      "title": {
+        "en": "Lesson (Draft)",
+        "ko": "수업 (초안)",
+        "fr": "Leçon (Brouillon)"
+      },
+      "header": {
+        "type": "row",
+        "spacing": 8,
+        "children": [
+          {
+            "type": "backbutton",
+            "label": {
+              "en": "Map",
+              "ko": "지도",
+              "fr": "Carte"
+            },
+            "action": {
+              "fn": "goto",
+              "args": {
+                "screen": "map"
+              }
+            }
+          },
+          {
+            "type": "text",
+            "style": "subtitle",
+            "weight": "bold",
+            "value": {
+              "en": "Lesson (DRAFT, not checked)",
+              "ko": "수업 (초안 · DRAFT, not checked)",
+              "fr": "Leçon (DRAFT, not checked)"
+            }
+          },
+          {
+            "type": "spacer",
+            "expand": true
+          },
+          {
+            "type": "button",
+            "label": {
+              "en": "Today",
+              "ko": "오늘",
+              "fr": "Aujourd'hui"
+            },
+            "icon": "today",
+            "variant": "outlined",
+            "color": "#FFFFFF",
+            "textColor": "#16181C",
+            "borderColor": "#DCDFE4",
+            "darkColor": "#181B20",
+            "darkTextColor": "#ECEEF1",
+            "darkBorderColor": "#2C3038",
+            "action": {
+              "fn": "goto",
+              "args": {
+                "screen": "today"
+              }
+            }
+          }
+        ]
+      },
+      "body": {
+        "type": "column",
+        "scroll": true,
+        "spacing": 12,
+        "children": [
+          {
+            "type": "text",
+            "style": "caption",
+            "value": {
+              "en": "DRAFT, not checked — Translations and Korean wording are draft, not yet checked. Four skills (read, write, listen stand-in, speak stand-in) cover five parts (rule, steps, example, drill, repeat).",
+              "ko": "DRAFT, not checked — 모든 번역과 한국어 문구는 아직 검수 전 초안입니다. 읽기·쓰기·듣기(자리 표시)·말하기(자리 표시) 4영역에서 5단계(규칙·단계·상황 예시·연습·복습)를 봅니다.",
+              "fr": "DRAFT, not checked — Les traductions et le texte coréen sont provisoires. Quatre compétences couvrent cinq parties (règle, étapes, exemple, exercice, révision)."
+            }
+          },
+          {
+            "type": "record",
+            "table": "lessons",
+            "rowId": "$selected:lessons",
+            "readOnly": true,
+            "layout": "chips",
+            "emptyText": {
+              "en": "Pick a lesson from Today or the Lessons map to see all four skills and five parts.",
+              "ko": "오늘 화면이나 수업 지도에서 수업을 고르면 4영역과 5단계를 볼 수 있습니다.",
+              "fr": "Choisissez une leçon sur Aujourd'hui ou la Carte pour voir ses quatre compétences et cinq parties."
+            },
+            "fields": [
+              "title",
+              "pairLabel",
+              "stringName",
+              "branch",
+              "afterTitle",
+              "draftStatus",
+              "rule",
+              "story",
+              "repeatNote"
+            ],
+            "compact": true
+          },
+          {
+            "type": "row",
+            "wrap": true,
+            "spacing": 8,
+            "children": [
+              {
+                "type": "button",
+                "showIf": {
+                  "table": "prefs",
+                  "id": "user",
+                  "column": "pair",
+                  "equals": "ko-en"
+                },
+                "label": {
+                  "en": "Mark finished",
+                  "ko": "수업 완료로 남기기",
+                  "fr": "Marquer comme terminée"
+                },
+                "icon": "check_circle",
+                "variant": "filled",
+                "color": "#2E7D6B",
+                "textColor": "#FFFFFF",
+                "darkColor": "#5CD6BC",
+                "darkTextColor": "#0E1B18",
+                "action": {
+                  "chain": [
+                    {
+                      "fn": "addRow",
+                      "args": {
+                        "table": "history",
+                        "values": {
+                          "pair": "ko-en",
+                          "pairLabel": "Korean → English",
+                          "lessonId": "ko-en-01-greetings",
+                          "title": "Korean → English lesson finished (DRAFT, not checked)",
+                          "skillLabel": "Read & Write",
+                          "finishedDate": "today",
+                          "summary": "5 parts reviewed · DRAFT sample entry",
+                          "isExample": false,
+                          "deleted": false,
+                          "draftStatus": "DRAFT, not checked"
+                        }
+                      }
+                    },
+                    {
+                      "fn": "goto",
+                      "args": {
+                        "screen": "history"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "button",
+                "showIf": {
+                  "table": "prefs",
+                  "id": "user",
+                  "column": "pair",
+                  "equals": "en-fr"
+                },
+                "label": {
+                  "en": "Mark finished",
+                  "ko": "수업 완료로 남기기",
+                  "fr": "Marquer comme terminée"
+                },
+                "icon": "check_circle",
+                "variant": "filled",
+                "color": "#2E7D6B",
+                "textColor": "#FFFFFF",
+                "darkColor": "#5CD6BC",
+                "darkTextColor": "#0E1B18",
+                "action": {
+                  "chain": [
+                    {
+                      "fn": "addRow",
+                      "args": {
+                        "table": "history",
+                        "values": {
+                          "pair": "en-fr",
+                          "pairLabel": "English → French",
+                          "lessonId": "en-fr-01-greetings",
+                          "title": "English → French lesson finished (DRAFT, not checked)",
+                          "skillLabel": "Read & Write",
+                          "finishedDate": "today",
+                          "summary": "5 parts reviewed · DRAFT sample entry",
+                          "isExample": false,
+                          "deleted": false,
+                          "draftStatus": "DRAFT, not checked"
+                        }
+                      }
+                    },
+                    {
+                      "fn": "goto",
+                      "args": {
+                        "screen": "history"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "button",
+                "label": {
+                  "en": "Switch lesson",
+                  "ko": "다른 수업 고르기",
+                  "fr": "Changer de leçon"
+                },
+                "icon": "account_tree",
+                "variant": "outlined",
+                "color": "#FFFFFF",
+                "textColor": "#16181C",
+                "borderColor": "#DCDFE4",
+                "darkColor": "#181B20",
+                "darkTextColor": "#ECEEF1",
+                "darkBorderColor": "#2C3038",
+                "action": {
+                  "fn": "goto",
+                  "args": {
+                    "screen": "map"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "type": "segments",
+            "id": "lesson_skills",
+            "dense": true,
+            "color": "#FFFFFF",
+            "textColor": "#16181C",
+            "borderColor": "#DCDFE4",
+            "selectedColor": "#2E7D6B",
+            "selectedTextColor": "#FFFFFF",
+            "darkColor": "#181B20",
+            "darkTextColor": "#ECEEF1",
+            "darkBorderColor": "#2C3038",
+            "darkSelectedColor": "#5CD6BC",
+            "darkSelectedTextColor": "#0E1B18",
+            "segments": [
+              {
+                "label": {
+                  "en": "Read",
+                  "ko": "읽기",
+                  "fr": "Lire"
+                },
+                "icon": "menu_book",
+                "child": {
+                  "type": "column",
+                  "spacing": 12,
+                  "children": [
+                    {
+                      "type": "card",
+                      "background": "#f8f1e4",
+                      "radius": 16,
+                      "padding": 16,
+                      "child": {
+                        "type": "column",
+                        "spacing": 8,
+                        "children": [
+                          {
+                            "type": "header",
+                            "size": "compact",
+                            "accent": "#2E7D6B",
+                            "icon": "menu_book",
+                            "eyebrow": {
+                              "en": "READ · FIVE PARTS",
+                              "ko": "읽기 · 5단계 (초안)",
+                              "fr": "LIRE · CINQ PARTIES"
+                            },
+                            "title": {
+                              "en": "Rule, steps, example, drill, repeat",
+                              "ko": "규칙 · 단계 · 상황 예시 · 연습 · 나중에 다시 보기",
+                              "fr": "Règle, étapes, exemple, exercice, révision"
+                            }
+                          },
+                          {
+                            "type": "list",
+                            "table": "lesson_parts",
+                            "titleColumn": "heading",
+                            "subtitleColumns": [
+                              "body"
+                            ],
+                            "metaColumns": [
+                              "draftStatus"
+                            ],
+                            "sortColumn": "partOrder",
+                            "sortDir": "asc",
+                            "filter": [
+                              {
+                                "column": "lessonId",
+                                "value": "$selected:lessons"
+                              }
+                            ],
+                            "swipeActions": []
+                          }
+                        ]
+                      },
+                      "darkBackground": "#26201a"
+                    },
+                    {
+                      "type": "card",
+                      "background": "#e3ebf5",
+                      "radius": 16,
+                      "padding": 16,
+                      "child": {
+                        "type": "column",
+                        "spacing": 8,
+                        "children": [
+                          {
+                            "type": "header",
+                            "size": "compact",
+                            "accent": "#2E7D6B",
+                            "icon": "help_outline",
+                            "eyebrow": {
+                              "en": "READ · DRILL LINES",
+                              "ko": "읽기 · 연습 문장 (초안)",
+                              "fr": "LIRE · PHRASES"
+                            },
+                            "title": {
+                              "en": "Prompt and native meaning",
+                              "ko": "문장과 뜻풀이 보기",
+                              "fr": "Phrase et sens"
+                            }
+                          },
+                          {
+                            "type": "list",
+                            "table": "drills",
+                            "titleColumn": "prompt",
+                            "subtitleColumns": [
+                              "meaning"
+                            ],
+                            "metaColumns": [
+                              "repeatLater",
+                              "draftStatus"
+                            ],
+                            "sortColumn": "itemOrder",
+                            "sortDir": "asc",
+                            "filter": [
+                              {
+                                "column": "lessonId",
+                                "value": "$selected:lessons"
+                              }
+                            ],
+                            "swipeActions": []
+                          }
+                        ]
+                      },
+                      "darkBackground": "#1a2330"
+                    }
+                  ]
+                }
+              },
+              {
+                "label": {
+                  "en": "Write",
+                  "ko": "쓰기",
+                  "fr": "Écrire"
+                },
+                "icon": "edit_note",
+                "child": {
+                  "type": "column",
+                  "spacing": 12,
+                  "children": [
+                    {
+                      "type": "card",
+                      "background": "#f8f1e4",
+                      "radius": 16,
+                      "padding": 16,
+                      "child": {
+                        "type": "column",
+                        "spacing": 8,
+                        "children": [
+                          {
+                            "type": "header",
+                            "size": "compact",
+                            "accent": "#2E7D6B",
+                            "icon": "edit_note",
+                            "eyebrow": {
+                              "en": "WRITE · TYPED DRILL",
+                              "ko": "쓰기 · 입력 연습 (초안)",
+                              "fr": "ÉCRIRE · SAISIE"
+                            },
+                            "title": {
+                              "en": "Type the target line below",
+                              "ko": "아래에 목표 문장을 직접 입력해 보세요",
+                              "fr": "Saisissez la phrase cible ci-dessous"
+                            }
+                          },
+                          {
+                            "type": "textinput",
+                            "hint": {
+                              "en": "Type a line from this lesson (e.g. Hello, nice to meet you. / Un café, s'il vous plaît.)",
+                              "ko": "이 수업의 문장을 입력해 보세요 (예: Hello, nice to meet you.)",
+                              "fr": "Saisissez une phrase (ex. Un café, s'il vous plaît.)"
+                            },
+                            "action": {
+                              "fn": "setField",
+                              "args": {
+                                "table": "prefs",
+                                "id": "user",
+                                "column": "drillDraft",
+                                "value": "$value"
+                              }
+                            }
+                          },
+                          {
+                            "type": "field",
+                            "label": {
+                              "en": "Your typed line",
+                              "ko": "입력한 문장",
+                              "fr": "Votre saisie"
+                            },
+                            "table": "prefs",
+                            "rowId": "user",
+                            "column": "drillDraft",
+                            "emptyText": {
+                              "en": "Nothing typed yet. Write your answer in the box above.",
+                              "ko": "아직 입력한 문장이 없습니다. 위 칸에 답을 써 보세요.",
+                              "fr": "Rien de saisi. Écrivez votre réponse ci-dessus."
+                            }
+                          },
+                          {
+                            "type": "text",
+                            "style": "caption",
+                            "value": {
+                              "en": "STAND-IN: Automatic typed checking (exact vs 'Almost' for accents/politeness by fixed rules, no AI) connects when the shared drill checker lands.",
+                              "ko": "자리 표시: 자동 입력 채점(맞아요 / 거의 맞았어요 · 고정 규칙 기반, AI 없음)은 공용 연습 검사기 연결 시 동작합니다.",
+                              "fr": "EMPLACEMENT RÉSERVÉ : La vérification automatique par règles fixes (sans IA) sera reliée au module partagé."
+                            }
+                          }
+                        ]
+                      },
+                      "darkBackground": "#26201a"
+                    },
+                    {
+                      "type": "card",
+                      "background": "#e3ebf5",
+                      "radius": 16,
+                      "padding": 16,
+                      "child": {
+                        "type": "column",
+                        "spacing": 8,
+                        "children": [
+                          {
+                            "type": "header",
+                            "size": "compact",
+                            "accent": "#2E7D6B",
+                            "icon": "format_list_bulleted",
+                            "eyebrow": {
+                              "en": "WRITE · FIVE PARTS & EXPECTED ANSWERS",
+                              "ko": "쓰기 · 5단계 및 정답 예시 (초안)",
+                              "fr": "ÉCRIRE · CINQ PARTIES ET RÉPONSES"
+                            },
+                            "title": {
+                              "en": "Five parts and drill answers",
+                              "ko": "5단계 안내와 연습 정답 예시",
+                              "fr": "Cinq parties et réponses attendues"
+                            }
+                          },
+                          {
+                            "type": "list",
+                            "table": "lesson_parts",
+                            "titleColumn": "heading",
+                            "subtitleColumns": [
+                              "body"
+                            ],
+                            "metaColumns": [
+                              "draftStatus"
+                            ],
+                            "sortColumn": "partOrder",
+                            "sortDir": "asc",
+                            "filter": [
+                              {
+                                "column": "lessonId",
+                                "value": "$selected:lessons"
+                              }
+                            ],
+                            "swipeActions": []
+                          },
+                          {
+                            "type": "list",
+                            "table": "drills",
+                            "titleColumn": "meaning",
+                            "subtitleColumns": [
+                              "answer"
+                            ],
+                            "metaColumns": [
+                              "repeatLater",
+                              "draftStatus"
+                            ],
+                            "sortColumn": "itemOrder",
+                            "sortDir": "asc",
+                            "filter": [
+                              {
+                                "column": "lessonId",
+                                "value": "$selected:lessons"
+                              }
+                            ],
+                            "swipeActions": []
+                          }
+                        ]
+                      },
+                      "darkBackground": "#1a2330"
+                    }
+                  ]
+                }
+              },
+              {
+                "label": {
+                  "en": "Listen",
+                  "ko": "듣기",
+                  "fr": "Écouter"
+                },
+                "icon": "record_voice_over",
+                "child": {
+                  "type": "column",
+                  "spacing": 12,
+                  "children": [
+                    {
+                      "type": "card",
+                      "background": "#f8f1e4",
+                      "radius": 16,
+                      "padding": 16,
+                      "child": {
+                        "type": "column",
+                        "spacing": 8,
+                        "children": [
+                          {
+                            "type": "header",
+                            "size": "compact",
+                            "accent": "#2E7D6B",
+                            "icon": "record_voice_over",
+                            "eyebrow": {
+                              "en": "STAND-IN · LISTENING",
+                              "ko": "자리 표시 · 듣기 (초안)",
+                              "fr": "EMPLACEMENT RÉSERVÉ · ÉCOUTE"
+                            },
+                            "title": {
+                              "en": "Engine audio playback comes later",
+                              "ko": "엔진 오디오 재생 기능이 추후 연결됩니다",
+                              "fr": "La lecture audio du moteur arrivera plus tard"
+                            }
+                          },
+                          {
+                            "type": "text",
+                            "style": "body",
+                            "value": {
+                              "en": "STAND-IN: Audio playback is not yet in the building blocks. Listening drills will play fixed clips from the engine (no AI features). Read the five parts and listening lines below for now.",
+                              "ko": "자리 표시: 현재 블록에는 오디오 재생 기능이 없습니다. 추후 엔진에서 고정 음성 클립을 재생합니다(AI 기능 없음). 지금은 아래 5단계와 문장을 참고해 주세요.",
+                              "fr": "EMPLACEMENT RÉSERVÉ : La lecture audio arrivera avec le moteur (clips fixes uniquement, sans IA)."
+                            }
+                          }
+                        ]
+                      },
+                      "darkBackground": "#26201a"
+                    },
+                    {
+                      "type": "card",
+                      "background": "#e3ebf5",
+                      "radius": 16,
+                      "padding": 16,
+                      "child": {
+                        "type": "column",
+                        "spacing": 8,
+                        "children": [
+                          {
+                            "type": "header",
+                            "size": "compact",
+                            "accent": "#2E7D6B",
+                            "icon": "format_list_bulleted",
+                            "eyebrow": {
+                              "en": "LISTEN · FIVE PARTS",
+                              "ko": "듣기 · 5단계 (초안)",
+                              "fr": "ÉCOUTER · CINQ PARTIES"
+                            },
+                            "title": {
+                              "en": "Rule, steps, example, drill, repeat",
+                              "ko": "규칙 · 단계 · 상황 예시 · 연습 · 나중에 다시 보기",
+                              "fr": "Règle, étapes, exemple, exercice, révision"
+                            }
+                          },
+                          {
+                            "type": "list",
+                            "table": "lesson_parts",
+                            "titleColumn": "heading",
+                            "subtitleColumns": [
+                              "body"
+                            ],
+                            "metaColumns": [
+                              "draftStatus"
+                            ],
+                            "sortColumn": "partOrder",
+                            "sortDir": "asc",
+                            "filter": [
+                              {
+                                "column": "lessonId",
+                                "value": "$selected:lessons"
+                              }
+                            ],
+                            "swipeActions": []
+                          }
+                        ]
+                      },
+                      "darkBackground": "#1a2330"
+                    },
+                    {
+                      "type": "card",
+                      "background": "#d8eadb",
+                      "radius": 16,
+                      "padding": 16,
+                      "child": {
+                        "type": "column",
+                        "spacing": 8,
+                        "children": [
+                          {
+                            "type": "header",
+                            "size": "compact",
+                            "accent": "#2E7D6B",
+                            "icon": "music_note",
+                            "eyebrow": {
+                              "en": "LISTEN · LINES TO HEAR (STAND-IN)",
+                              "ko": "듣기 · 들을 문장 (자리 표시)",
+                              "fr": "ÉCOUTER · PHRASES (ATTENTE)"
+                            },
+                            "title": {
+                              "en": "5 target lines for audio playback",
+                              "ko": "오디오 연결 예정 문장 5개",
+                              "fr": "5 phrases prévues pour l'écoute"
+                            }
+                          },
+                          {
+                            "type": "list",
+                            "table": "drills",
+                            "titleColumn": "prompt",
+                            "subtitleColumns": [
+                              "meaning"
+                            ],
+                            "metaColumns": [
+                              "draftStatus"
+                            ],
+                            "sortColumn": "itemOrder",
+                            "sortDir": "asc",
+                            "filter": [
+                              {
+                                "column": "lessonId",
+                                "value": "$selected:lessons"
+                              }
+                            ],
+                            "swipeActions": []
+                          }
+                        ]
+                      },
+                      "darkBackground": "#1a2a1e"
+                    }
+                  ]
+                }
+              },
+              {
+                "label": {
+                  "en": "Speak",
+                  "ko": "말하기",
+                  "fr": "Parler"
+                },
+                "icon": "record_voice_over",
+                "child": {
+                  "type": "column",
+                  "spacing": 12,
+                  "children": [
+                    {
+                      "type": "card",
+                      "background": "#f8f1e4",
+                      "radius": 16,
+                      "padding": 16,
+                      "child": {
+                        "type": "column",
+                        "spacing": 8,
+                        "children": [
+                          {
+                            "type": "header",
+                            "size": "compact",
+                            "accent": "#2E7D6B",
+                            "icon": "record_voice_over",
+                            "eyebrow": {
+                              "en": "STAND-IN · SPEAKING",
+                              "ko": "자리 표시 · 말하기 (초안)",
+                              "fr": "EMPLACEMENT RÉSERVÉ · PAROLE"
+                            },
+                            "title": {
+                              "en": "Engine voice check comes later",
+                              "ko": "엔진 발화 확인 기능이 추후 연결됩니다",
+                              "fr": "La vérification vocale du moteur arrivera plus tard"
+                            }
+                          },
+                          {
+                            "type": "text",
+                            "style": "body",
+                            "value": {
+                              "en": "STAND-IN: Microphone & voice check are not yet in the building blocks (no AI features). Practice saying the five parts and phrases aloud below.",
+                              "ko": "자리 표시: 현재 블록에는 마이크·발화 확인 기능이 없습니다(AI 기능 없음). 아래 5단계와 문장을 소리 내어 읽어 보세요.",
+                              "fr": "EMPLACEMENT RÉSERVÉ : Le contrôle vocal du moteur arrivera plus tard (sans IA)."
+                            }
+                          }
+                        ]
+                      },
+                      "darkBackground": "#26201a"
+                    },
+                    {
+                      "type": "card",
+                      "background": "#e3ebf5",
+                      "radius": 16,
+                      "padding": 16,
+                      "child": {
+                        "type": "column",
+                        "spacing": 8,
+                        "children": [
+                          {
+                            "type": "header",
+                            "size": "compact",
+                            "accent": "#2E7D6B",
+                            "icon": "format_list_bulleted",
+                            "eyebrow": {
+                              "en": "SPEAK · FIVE PARTS",
+                              "ko": "말하기 · 5단계 (초안)",
+                              "fr": "PARLER · CINQ PARTIES"
+                            },
+                            "title": {
+                              "en": "Rule, steps, example, drill, repeat",
+                              "ko": "규칙 · 단계 · 상황 예시 · 연습 · 나중에 다시 보기",
+                              "fr": "Règle, étapes, exemple, exercice, révision"
+                            }
+                          },
+                          {
+                            "type": "list",
+                            "table": "lesson_parts",
+                            "titleColumn": "heading",
+                            "subtitleColumns": [
+                              "body"
+                            ],
+                            "metaColumns": [
+                              "draftStatus"
+                            ],
+                            "sortColumn": "partOrder",
+                            "sortDir": "asc",
+                            "filter": [
+                              {
+                                "column": "lessonId",
+                                "value": "$selected:lessons"
+                              }
+                            ],
+                            "swipeActions": []
+                          }
+                        ]
+                      },
+                      "darkBackground": "#1a2330"
+                    },
+                    {
+                      "type": "card",
+                      "background": "#d8eadb",
+                      "radius": 16,
+                      "padding": 16,
+                      "child": {
+                        "type": "column",
+                        "spacing": 8,
+                        "children": [
+                          {
+                            "type": "header",
+                            "size": "compact",
+                            "accent": "#2E7D6B",
+                            "icon": "record_voice_over",
+                            "eyebrow": {
+                              "en": "SPEAK · SAY ALOUD (STAND-IN)",
+                              "ko": "말하기 · 소리 내어 읽기 (자리 표시)",
+                              "fr": "PARLER · À VOIX HAUTE (ATTENTE)"
+                            },
+                            "title": {
+                              "en": "5 lines to speak and repeat later",
+                              "ko": "소리 내어 말하고 나중에 다시 볼 5문장",
+                              "fr": "5 phrases à prononcer et revoir"
+                            }
+                          },
+                          {
+                            "type": "list",
+                            "table": "drills",
+                            "titleColumn": "answer",
+                            "subtitleColumns": [
+                              "meaning"
+                            ],
+                            "metaColumns": [
+                              "repeatLater",
+                              "draftStatus"
+                            ],
+                            "sortColumn": "itemOrder",
+                            "sortDir": "asc",
+                            "filter": [
+                              {
+                                "column": "lessonId",
+                                "value": "$selected:lessons"
+                              }
+                            ],
+                            "swipeActions": []
+                          }
+                        ]
+                      },
+                      "darkBackground": "#1a2a1e"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "map": {
+      "title": {
+        "en": "Lessons map",
+        "ko": "수업 지도",
+        "fr": "Carte des leçons"
+      },
+      "body": {
+        "type": "column",
+        "scroll": true,
+        "spacing": 12,
+        "children": [
+          {
+            "type": "card",
+            "background": "#f8f1e4",
+            "radius": 16,
+            "padding": 16,
+            "child": {
+              "type": "column",
+              "spacing": 8,
+              "children": [
+                {
+                  "type": "header",
+                  "size": "compact",
+                  "accent": "#2E7D6B",
+                  "icon": "translate",
+                  "eyebrow": {
+                    "en": "PAIR SWITCH",
+                    "ko": "언어 쌍 전환 · 초안",
+                    "fr": "CHANGER DE PAIRE"
+                  },
+                  "title": {
+                    "en": "Pick Korean → English or English → French",
+                    "ko": "한국어 → English 또는 English → Français",
+                    "fr": "Coréen → Anglais ou Anglais → Français"
+                  }
+                },
+                {
+                  "type": "pick",
+                  "variant": "segmented",
+                  "table": "prefs",
+                  "rowId": "user",
+                  "column": "pair",
+                  "label": {
+                    "en": "Language pair",
+                    "ko": "언어 쌍",
+                    "fr": "Paire de langues"
+                  },
+                  "color": "#FFFFFF",
+                  "textColor": "#16181C",
+                  "borderColor": "#DCDFE4",
+                  "selectedColor": "#2E7D6B",
+                  "selectedTextColor": "#FFFFFF",
+                  "darkColor": "#181B20",
+                  "darkTextColor": "#ECEEF1",
+                  "darkBorderColor": "#2C3038",
+                  "darkSelectedColor": "#5CD6BC",
+                  "darkSelectedTextColor": "#0E1B18",
+                  "options": [
+                    {
+                      "value": "ko-en",
+                      "label": {
+                        "en": "Korean → English",
+                        "ko": "한국어 → English",
+                        "fr": "Coréen → Anglais"
+                      },
+                      "action": {
+                        "fn": "setSetting",
+                        "args": {
+                          "key": "activePair",
+                          "value": "ko-en"
+                        }
+                      }
+                    },
+                    {
+                      "value": "en-fr",
+                      "label": {
+                        "en": "English → French",
+                        "ko": "English → Français",
+                        "fr": "Anglais → Français"
+                      },
+                      "action": {
+                        "fn": "setSetting",
+                        "args": {
+                          "key": "activePair",
+                          "value": "en-fr"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "style": "caption",
+                  "value": {
+                    "en": "Strings fork into branches — nothing locks and a lesson is not a day. All lessons and Korean wording are DRAFT, not checked.",
+                    "ko": "줄기가 갈래로 나뉩니다 — 잠김 없이 아무 수업이나 열 수 있습니다. 모든 수업과 한국어 문구는 DRAFT, not checked입니다.",
+                    "fr": "Les fils se séparent en branches — rien ne se bloque. Toutes les leçons sont marquées DRAFT, not checked."
+                  }
+                }
+              ]
+            },
+            "darkBackground": "#26201a"
+          },
+          {
+            "type": "card",
+            "background": "#e3ebf5",
+            "radius": 16,
+            "padding": 16,
+            "child": {
+              "type": "column",
+              "spacing": 8,
+              "children": [
+                {
+                  "type": "header",
+                  "size": "compact",
+                  "accent": "#2E7D6B",
+                  "icon": "account_tree",
+                  "eyebrow": {
+                    "en": "GROUPED TILES & SEARCH",
+                    "ko": "갈래별 수업과 검색 · 초안",
+                    "fr": "TUILES GROUPÉES ET RECHERCHE"
+                  },
+                  "title": {
+                    "en": "Search or tap any tile to open",
+                    "ko": "검색하거나 원하는 수업 타일을 눌러 여세요",
+                    "fr": "Cherchez ou touchez une leçon"
+                  }
+                },
+                {
+                  "type": "cards",
+                  "showIf": {
+                    "table": "prefs",
+                    "id": "user",
+                    "column": "pair",
+                    "equals": "ko-en"
+                  },
+                  "table": "lessons",
+                  "filter": {
+                    "column": "pair",
+                    "value": "ko-en"
+                  },
+                  "layout": "flow",
+                  "connectorColumn": "forkNote",
+                  "groupBy": "branch",
+                  "title": "title",
+                  "subtitle": "subtitle",
+                  "search": true,
+                  "searchColumns": [
+                    "title",
+                    "subtitle",
+                    "branch",
+                    "rule"
+                  ],
+                  "sortBy": "sortOrder",
+                  "sortDir": "asc",
+                  "tags": [
+                    {
+                      "column": "pairLabel",
+                      "colors": {
+                        "Korean → English": "blue",
+                        "English → French": "purple"
+                      }
+                    },
+                    {
+                      "column": "draftStatus",
+                      "colors": {
+                        "DRAFT, not checked": "amber"
+                      }
+                    }
+                  ],
+                  "swipeActions": [],
+                  "builtinDelete": false,
+                  "action": {
+                    "chain": [
+                      {
+                        "fn": "selectRow",
+                        "args": {
+                          "table": "lessons"
+                        }
+                      },
+                      {
+                        "fn": "goto",
+                        "args": {
+                          "screen": "lesson"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "cards",
+                  "showIf": {
+                    "table": "prefs",
+                    "id": "user",
+                    "column": "pair",
+                    "equals": "en-fr"
+                  },
+                  "table": "lessons",
+                  "filter": {
+                    "column": "pair",
+                    "value": "en-fr"
+                  },
+                  "layout": "flow",
+                  "connectorColumn": "forkNote",
+                  "groupBy": "branch",
+                  "title": "title",
+                  "subtitle": "subtitle",
+                  "search": true,
+                  "searchColumns": [
+                    "title",
+                    "subtitle",
+                    "branch",
+                    "rule"
+                  ],
+                  "sortBy": "sortOrder",
+                  "sortDir": "asc",
+                  "tags": [
+                    {
+                      "column": "pairLabel",
+                      "colors": {
+                        "Korean → English": "blue",
+                        "English → French": "purple"
+                      }
+                    },
+                    {
+                      "column": "draftStatus",
+                      "colors": {
+                        "DRAFT, not checked": "amber"
+                      }
+                    }
+                  ],
+                  "swipeActions": [],
+                  "builtinDelete": false,
+                  "action": {
+                    "chain": [
+                      {
+                        "fn": "selectRow",
+                        "args": {
+                          "table": "lessons"
+                        }
+                      },
+                      {
+                        "fn": "goto",
+                        "args": {
+                          "screen": "lesson"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "darkBackground": "#1a2330"
+          }
+        ]
+      }
+    },
+    "plan": {
+      "title": {
+        "en": "Plan",
+        "ko": "선택 계획",
+        "fr": "Programme"
+      },
+      "body": {
+        "type": "column",
+        "scroll": true,
+        "spacing": 12,
+        "children": [
+          {
+            "type": "card",
+            "background": "#f8f1e4",
+            "radius": 16,
+            "padding": 16,
+            "child": {
+              "type": "column",
+              "spacing": 8,
+              "children": [
+                {
+                  "type": "header",
+                  "size": "compact",
+                  "accent": "#2E7D6B",
+                  "icon": "tune",
+                  "eyebrow": {
+                    "en": "OPTIONAL PLAN · DRAFT",
+                    "ko": "선택 계획 · 초안",
+                    "fr": "PROGRAMME FACULTATIF · BROUILLON"
+                  },
+                  "title": {
+                    "en": "Laid out by rule — drop or pause anytime",
+                    "ko": "규칙으로 만든 가벼운 계획 — 언제든 끄기 가능",
+                    "fr": "Organisé par règle — arrêtez ou mettez en pause librement"
+                  }
+                },
+                {
+                  "type": "text",
+                  "style": "caption",
+                  "value": {
+                    "en": "Following no plan is normal. A missed day never blocks anything, and nothing locks.",
+                    "ko": "계획 없이 배워도 괜찮아요. 하루 쉬어도 아무것도 잠기지 않아요. (한국어 표현 검수 전 초안)",
+                    "fr": "Apprendre sans programme est normal. Un jour sauté ne bloque jamais rien."
+                  }
+                },
+                {
+                  "type": "column",
+                  "showIf": {
+                    "table": "prefs",
+                    "id": "user",
+                    "column": "planDropped",
+                    "equals": false
+                  },
+                  "spacing": 8,
+                  "children": [
+                    {
+                      "type": "pick",
+                      "variant": "segmented",
+                      "table": "prefs",
+                      "rowId": "user",
+                      "column": "planMinutes",
+                      "label": {
+                        "en": "Minutes a day",
+                        "ko": "하루 시간",
+                        "fr": "Minutes par jour"
+                      },
+                      "color": "#FFFFFF",
+                      "textColor": "#16181C",
+                      "borderColor": "#DCDFE4",
+                      "selectedColor": "#2E7D6B",
+                      "selectedTextColor": "#FFFFFF",
+                      "darkColor": "#181B20",
+                      "darkTextColor": "#ECEEF1",
+                      "darkBorderColor": "#2C3038",
+                      "darkSelectedColor": "#5CD6BC",
+                      "darkSelectedTextColor": "#0E1B18",
+                      "options": [
+                        {
+                          "value": "10",
+                          "label": {
+                            "en": "10 min",
+                            "ko": "10분",
+                            "fr": "10 min"
+                          }
+                        },
+                        {
+                          "value": "15",
+                          "label": {
+                            "en": "15 min",
+                            "ko": "15분",
+                            "fr": "15 min"
+                          }
+                        },
+                        {
+                          "value": "20",
+                          "label": {
+                            "en": "20 min",
+                            "ko": "20분",
+                            "fr": "20 min"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "pick",
+                      "variant": "segmented",
+                      "table": "prefs",
+                      "rowId": "user",
+                      "column": "planDaysLabel",
+                      "label": {
+                        "en": "Weekly days",
+                        "ko": "요일 묶음",
+                        "fr": "Jours de la semaine"
+                      },
+                      "color": "#FFFFFF",
+                      "textColor": "#16181C",
+                      "borderColor": "#DCDFE4",
+                      "selectedColor": "#2E7D6B",
+                      "selectedTextColor": "#FFFFFF",
+                      "darkColor": "#181B20",
+                      "darkTextColor": "#ECEEF1",
+                      "darkBorderColor": "#2C3038",
+                      "darkSelectedColor": "#5CD6BC",
+                      "darkSelectedTextColor": "#0E1B18",
+                      "options": [
+                        {
+                          "value": "Mon · Wed · Fri",
+                          "label": {
+                            "en": "Mon · Wed · Fri",
+                            "ko": "월 · 수 · 금",
+                            "fr": "Lun · Mer · Ven"
+                          }
+                        },
+                        {
+                          "value": "Tue · Thu · Sat",
+                          "label": {
+                            "en": "Tue · Thu · Sat",
+                            "ko": "화 · 목 · 토",
+                            "fr": "Mar · Jeu · Sam"
+                          }
+                        },
+                        {
+                          "value": "Every day",
+                          "label": {
+                            "en": "Every day",
+                            "ko": "매일",
+                            "fr": "Tous les jours"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "row",
+                      "wrap": true,
+                      "spacing": 8,
+                      "children": [
+                        {
+                          "type": "button",
+                          "showIf": {
+                            "table": "prefs",
+                            "id": "user",
+                            "column": "planPaused",
+                            "equals": false
+                          },
+                          "label": {
+                            "en": "Pause plan",
+                            "ko": "잠시 멈추기",
+                            "fr": "Mettre en pause"
+                          },
+                          "icon": "pause",
+                          "variant": "outlined",
+                          "color": "#FFFFFF",
+                          "textColor": "#16181C",
+                          "borderColor": "#DCDFE4",
+                          "darkColor": "#181B20",
+                          "darkTextColor": "#ECEEF1",
+                          "darkBorderColor": "#2C3038",
+                          "action": {
+                            "chain": [
+                              {
+                                "fn": "setField",
+                                "args": {
+                                  "table": "prefs",
+                                  "id": "user",
+                                  "column": "planPaused",
+                                  "value": true
+                                }
+                              },
+                              {
+                                "fn": "setField",
+                                "args": {
+                                  "table": "prefs",
+                                  "id": "user",
+                                  "column": "planStatus",
+                                  "value": "Paused"
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "type": "button",
+                          "showIf": {
+                            "table": "prefs",
+                            "id": "user",
+                            "column": "planPaused",
+                            "equals": true
+                          },
+                          "label": {
+                            "en": "Resume plan",
+                            "ko": "다시 이어하기",
+                            "fr": "Reprendre"
+                          },
+                          "icon": "play_arrow",
+                          "variant": "filled",
+                          "color": "#2E7D6B",
+                          "textColor": "#FFFFFF",
+                          "darkColor": "#5CD6BC",
+                          "darkTextColor": "#0E1B18",
+                          "action": {
+                            "chain": [
+                              {
+                                "fn": "setField",
+                                "args": {
+                                  "table": "prefs",
+                                  "id": "user",
+                                  "column": "planPaused",
+                                  "value": false
+                                }
+                              },
+                              {
+                                "fn": "setField",
+                                "args": {
+                                  "table": "prefs",
+                                  "id": "user",
+                                  "column": "planStatus",
+                                  "value": "Active (optional)"
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "type": "button",
+                          "label": {
+                            "en": "Drop plan",
+                            "ko": "계획 끄기",
+                            "fr": "Retirer le programme"
+                          },
+                          "icon": "close",
+                          "variant": "outlined",
+                          "color": "#FFFFFF",
+                          "textColor": "#16181C",
+                          "borderColor": "#DCDFE4",
+                          "darkColor": "#181B20",
+                          "darkTextColor": "#ECEEF1",
+                          "darkBorderColor": "#2C3038",
+                          "action": {
+                            "chain": [
+                              {
+                                "fn": "setField",
+                                "args": {
+                                  "table": "prefs",
+                                  "id": "user",
+                                  "column": "planDropped",
+                                  "value": true
+                                }
+                              },
+                              {
+                                "fn": "setField",
+                                "args": {
+                                  "table": "prefs",
+                                  "id": "user",
+                                  "column": "planStatus",
+                                  "value": "No plan"
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "column",
+                  "showIf": {
+                    "table": "prefs",
+                    "id": "user",
+                    "column": "planDropped",
+                    "equals": true
+                  },
+                  "spacing": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "style": "body",
+                      "weight": "bold",
+                      "value": {
+                        "en": "Plan dropped. Following no plan is normal — every lesson stays open.",
+                        "ko": "계획을 껐어요. 계획 없이 원하는 수업을 골라 배울 수 있어요.",
+                        "fr": "Programme retiré. Apprendre sans programme est normal."
+                      }
+                    },
+                    {
+                      "type": "button",
+                      "label": {
+                        "en": "Undo",
+                        "ko": "되돌리기 (Undo)",
+                        "fr": "Annuler"
+                      },
+                      "icon": "undo",
+                      "variant": "filled",
+                      "color": "#2E7D6B",
+                      "textColor": "#FFFFFF",
+                      "darkColor": "#5CD6BC",
+                      "darkTextColor": "#0E1B18",
+                      "action": {
+                        "chain": [
+                          {
+                            "fn": "setField",
+                            "args": {
+                              "table": "prefs",
+                              "id": "user",
+                              "column": "planDropped",
+                              "value": false
+                            }
+                          },
+                          {
+                            "fn": "setField",
+                            "args": {
+                              "table": "prefs",
+                              "id": "user",
+                              "column": "planPaused",
+                              "value": false
+                            }
+                          },
+                          {
+                            "fn": "setField",
+                            "args": {
+                              "table": "prefs",
+                              "id": "user",
+                              "column": "planStatus",
+                              "value": "Active (optional)"
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            "darkBackground": "#26201a"
+          },
+          {
+            "type": "card",
+            "showIf": {
+              "table": "prefs",
+              "id": "user",
+              "column": "planDropped",
+              "equals": false
+            },
+            "background": "#e3ebf5",
+            "radius": 16,
+            "padding": 16,
+            "child": {
+              "type": "column",
+              "spacing": 8,
+              "children": [
+                {
+                  "type": "header",
+                  "size": "compact",
+                  "accent": "#2E7D6B",
+                  "icon": "calendar_month",
+                  "eyebrow": {
+                    "en": "SHOWN BY WEEK",
+                    "ko": "주간 보기 · 초안",
+                    "fr": "PAR SEMAINE"
+                  },
+                  "title": {
+                    "en": "This week's suggested lessons",
+                    "ko": "이번 주 수업 흐름 (하루 쉬어도 밀리지 않아요)",
+                    "fr": "Leçons suggérées cette semaine"
+                  }
+                },
+                {
+                  "type": "calendar",
+                  "table": "plan_days",
+                  "weekBoxes": true,
+                  "mergeWeekend": false,
+                  "weekendTint": true,
+                  "todayStyle": "accent",
+                  "weekStart": "monday",
+                  "dateColumns": [
+                    "date"
+                  ],
+                  "dateColumn": "date",
+                  "titleColumn": "lessonTitle",
+                  "doneColumn": "status",
+                  "statusColumn": "status",
+                  "doneValue": "done",
+                  "openValue": "planned",
+                  "kindColumn": "pairLabel",
+                  "kindColors": {
+                    "Korean → English": "teal",
+                    "English → French": "purple"
+                  },
+                  "action": {
+                    "chain": [
+                      {
+                        "fn": "selectRow",
+                        "args": {
+                          "table": "lessons",
+                          "idColumn": "lessonId"
+                        }
+                      },
+                      {
+                        "fn": "goto",
+                        "args": {
+                          "screen": "lesson"
+                        }
+                      }
+                    ]
+                  },
+                  "settingKey": "planWeek"
+                },
+                {
+                  "type": "cards",
+                  "table": "plan_days",
+                  "sortBy": "date",
+                  "sortDir": "asc",
+                  "title": "dayLabel",
+                  "subtitle": "lessonTitle",
+                  "density": "row",
+                  "tags": [
+                    {
+                      "column": "pairLabel",
+                      "colors": {
+                        "Korean → English": "teal",
+                        "English → French": "purple"
+                      }
+                    },
+                    {
+                      "column": "status",
+                      "colors": {
+                        "done": "green",
+                        "planned": "blue",
+                        "skipped": "grey"
+                      }
+                    },
+                    {
+                      "column": "draftStatus",
+                      "colors": {
+                        "DRAFT, not checked": "amber"
+                      }
+                    }
+                  ],
+                  "swipeActions": [
+                    {
+                      "label": {
+                        "en": "Done",
+                        "ko": "완료",
+                        "fr": "Fait"
+                      },
+                      "icon": "check",
+                      "action": {
+                        "fn": "setField",
+                        "args": {
+                          "table": "plan_days",
+                          "column": "status",
+                          "value": "done"
+                        }
+                      }
+                    },
+                    {
+                      "label": {
+                        "en": "Skip",
+                        "ko": "건너뛰기",
+                        "fr": "Passer"
+                      },
+                      "icon": "event_note",
+                      "action": {
+                        "fn": "setField",
+                        "args": {
+                          "table": "plan_days",
+                          "column": "status",
+                          "value": "skipped"
+                        }
+                      }
+                    }
+                  ],
+                  "builtinDelete": false,
+                  "action": {
+                    "chain": [
+                      {
+                        "fn": "selectRow",
+                        "args": {
+                          "table": "lessons",
+                          "idColumn": "lessonId"
+                        }
+                      },
+                      {
+                        "fn": "goto",
+                        "args": {
+                          "screen": "lesson"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "darkBackground": "#1a2330"
+          }
+        ]
+      }
+    },
+    "history": {
+      "title": {
+        "en": "History",
+        "ko": "수업 기록",
+        "fr": "Historique"
+      },
+      "body": {
+        "type": "column",
+        "scroll": true,
+        "spacing": 12,
+        "children": [
+          {
+            "type": "card",
+            "background": "#d8eadb",
+            "radius": 16,
+            "padding": 16,
+            "child": {
+              "type": "column",
+              "spacing": 8,
+              "children": [
+                {
+                  "type": "header",
+                  "size": "compact",
+                  "accent": "#2E7D6B",
+                  "icon": "spa",
+                  "eyebrow": {
+                    "en": "STREAK IS A SUGGESTION, NEVER A RULE",
+                    "ko": "참고용 응원 · 규칙 아님",
+                    "fr": "SUGGESTION, JAMAIS UNE RÈGLE"
+                  },
+                  "title": {
+                    "en": "Every finished lesson counts",
+                    "ko": "하루 쉬어도 아무것도 잠기지 않아요 (초안)",
+                    "fr": "Chaque leçon terminée compte"
+                  }
+                },
+                {
+                  "type": "row",
+                  "spacing": 8,
+                  "children": [
+                    {
+                      "type": "stat",
+                      "table": "prefs",
+                      "agg": "max",
+                      "valueColumn": "daysInARow",
+                      "unit": "days",
+                      "label": {
+                        "en": "Days in a row",
+                        "ko": "연속 일수 (참고용)",
+                        "fr": "Jours de suite"
+                      }
+                    },
+                    {
+                      "type": "stat",
+                      "table": "prefs",
+                      "agg": "max",
+                      "valueColumn": "daysThisWeek",
+                      "unit": "days",
+                      "label": {
+                        "en": "Days this week",
+                        "ko": "이번 주",
+                        "fr": "Cette semaine"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            "darkBackground": "#1a2a1e"
+          },
+          {
+            "type": "card",
+            "background": "#e3ebf5",
+            "radius": 16,
+            "padding": 16,
+            "child": {
+              "type": "column",
+              "spacing": 8,
+              "children": [
+                {
+                  "type": "header",
+                  "size": "compact",
+                  "accent": "#2E7D6B",
+                  "icon": "history",
+                  "eyebrow": {
+                    "en": "FINISHED LESSONS · DRAFT",
+                    "ko": "완료한 수업 · 초안",
+                    "fr": "LEÇONS TERMINÉES · BROUILLON"
+                  },
+                  "title": {
+                    "en": "Sample completed lessons",
+                    "ko": "마친 수업 목록 (예시 초안)",
+                    "fr": "Exemples de leçons terminées"
+                  },
+                  "actions": [
+                    {
+                      "type": "button",
+                      "showIf": {
+                        "table": "prefs",
+                        "id": "user",
+                        "column": "historyCleared",
+                        "equals": false
+                      },
+                      "label": {
+                        "en": "Clear my history",
+                        "ko": "기록 비우기",
+                        "fr": "Effacer l'historique"
+                      },
+                      "icon": "delete_outline",
+                      "variant": "outlined",
+                      "color": "#FFFFFF",
+                      "textColor": "#16181C",
+                      "borderColor": "#DCDFE4",
+                      "darkColor": "#181B20",
+                      "darkTextColor": "#ECEEF1",
+                      "darkBorderColor": "#2C3038",
+                      "action": {
+                        "fn": "setField",
+                        "args": {
+                          "table": "prefs",
+                          "id": "user",
+                          "column": "historyCleared",
+                          "value": true
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "column",
+                  "showIf": {
+                    "table": "prefs",
+                    "id": "user",
+                    "column": "historyCleared",
+                    "equals": false
+                  },
+                  "spacing": 8,
+                  "children": [
+                    {
+                      "type": "list",
+                      "table": "history",
+                      "titleColumn": "title",
+                      "subtitleColumns": [
+                        "pairLabel",
+                        "finishedDate",
+                        "skillLabel",
+                        "summary"
+                      ],
+                      "metaColumns": [
+                        "draftStatus"
+                      ],
+                      "sortColumn": "finishedDate",
+                      "sortDir": "desc",
+                      "rowActions": [
+                        {
+                          "builtin": "softDelete",
+                          "flag": "deleted"
+                        }
+                      ],
+                      "example": {
+                        "column": "isExample",
+                        "label": {
+                          "en": "Examples",
+                          "ko": "예시",
+                          "fr": "Exemples"
+                        },
+                        "chipLabel": {
+                          "en": "Example",
+                          "ko": "예시",
+                          "fr": "Exemple"
+                        },
+                        "hideLabel": {
+                          "en": "Hide",
+                          "ko": "숨기기",
+                          "fr": "Masquer"
+                        },
+                        "hiddenFromSetting": "langlearnHistoryExampleHidden"
+                      },
+                      "emptyIcon": "history",
+                      "emptyTitle": {
+                        "en": "No finished lessons yet",
+                        "ko": "아직 완료한 수업이 없어요",
+                        "fr": "Aucune leçon terminée"
+                      },
+                      "emptyText": {
+                        "en": "Open any lesson on Today or Map to mark it finished.",
+                        "ko": "오늘 화면이나 지도에서 수업을 열고 완료로 남길 수 있어요.",
+                        "fr": "Ouvrez une leçon pour la marquer terminée."
+                      },
+                      "action": {
+                        "chain": [
+                          {
+                            "fn": "selectRow",
+                            "args": {
+                              "table": "lessons",
+                              "idColumn": "lessonId"
+                            }
+                          },
+                          {
+                            "fn": "goto",
+                            "args": {
+                              "screen": "lesson"
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "column",
+                  "showIf": {
+                    "table": "prefs",
+                    "id": "user",
+                    "column": "historyCleared",
+                    "equals": true
+                  },
+                  "spacing": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "style": "body",
+                      "weight": "bold",
+                      "value": {
+                        "en": "History cleared.",
+                        "ko": "수업 기록을 비웠어요.",
+                        "fr": "Historique effacé."
+                      }
+                    },
+                    {
+                      "type": "button",
+                      "label": {
+                        "en": "Undo",
+                        "ko": "되돌리기 (Undo)",
+                        "fr": "Annuler"
+                      },
+                      "icon": "undo",
+                      "variant": "filled",
+                      "color": "#2E7D6B",
+                      "textColor": "#FFFFFF",
+                      "darkColor": "#5CD6BC",
+                      "darkTextColor": "#0E1B18",
+                      "action": {
+                        "fn": "setField",
+                        "args": {
+                          "table": "prefs",
+                          "id": "user",
+                          "column": "historyCleared",
+                          "value": false
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            "darkBackground": "#1a2330"
+          }
+        ]
+      }
+    },
+    "settings": {
+      "title": {
+        "en": "Settings",
+        "ko": "설정",
+        "fr": "Réglages"
+      },
+      "body": {
+        "type": "column",
+        "scroll": true,
+        "spacing": 12,
+        "children": [
+          {
+            "type": "card",
+            "background": "#f8f1e4",
+            "radius": 16,
+            "padding": 16,
+            "child": {
+              "type": "column",
+              "spacing": 8,
+              "children": [
+                {
+                  "type": "header",
+                  "size": "compact",
+                  "accent": "#2E7D6B",
+                  "icon": "translate",
+                  "eyebrow": {
+                    "en": "PAIR & LEVEL",
+                    "ko": "언어 쌍과 수준 · 초안",
+                    "fr": "PAIRE ET NIVEAU"
+                  },
+                  "title": {
+                    "en": "Change your language pair or level anytime",
+                    "ko": "언어 쌍과 수준을 언제든 바꿀 수 있어요",
+                    "fr": "Changez de paire ou de niveau à tout moment"
+                  }
+                },
+                {
+                  "type": "pick",
+                  "variant": "segmented",
+                  "table": "prefs",
+                  "rowId": "user",
+                  "column": "pair",
+                  "label": {
+                    "en": "Language pair",
+                    "ko": "언어 쌍",
+                    "fr": "Paire de langues"
+                  },
+                  "color": "#FFFFFF",
+                  "textColor": "#16181C",
+                  "borderColor": "#DCDFE4",
+                  "selectedColor": "#2E7D6B",
+                  "selectedTextColor": "#FFFFFF",
+                  "darkColor": "#181B20",
+                  "darkTextColor": "#ECEEF1",
+                  "darkBorderColor": "#2C3038",
+                  "darkSelectedColor": "#5CD6BC",
+                  "darkSelectedTextColor": "#0E1B18",
+                  "options": [
+                    {
+                      "value": "ko-en",
+                      "label": {
+                        "en": "Korean → English",
+                        "ko": "한국어 → English",
+                        "fr": "Coréen → Anglais"
+                      },
+                      "action": {
+                        "fn": "setSetting",
+                        "args": {
+                          "key": "activePair",
+                          "value": "ko-en"
+                        }
+                      }
+                    },
+                    {
+                      "value": "en-fr",
+                      "label": {
+                        "en": "English → French",
+                        "ko": "English → Français",
+                        "fr": "Anglais → Français"
+                      },
+                      "action": {
+                        "fn": "setSetting",
+                        "args": {
+                          "key": "activePair",
+                          "value": "en-fr"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "pick",
+                  "variant": "segmented",
+                  "table": "prefs",
+                  "rowId": "user",
+                  "column": "level",
+                  "label": {
+                    "en": "Level",
+                    "ko": "수준",
+                    "fr": "Niveau"
+                  },
+                  "color": "#FFFFFF",
+                  "textColor": "#16181C",
+                  "borderColor": "#DCDFE4",
+                  "selectedColor": "#2E7D6B",
+                  "selectedTextColor": "#FFFFFF",
+                  "darkColor": "#181B20",
+                  "darkTextColor": "#ECEEF1",
+                  "darkBorderColor": "#2C3038",
+                  "darkSelectedColor": "#5CD6BC",
+                  "darkSelectedTextColor": "#0E1B18",
+                  "options": [
+                    {
+                      "value": "starter",
+                      "label": {
+                        "en": "Just starting",
+                        "ko": "처음 시작",
+                        "fr": "Débutant"
+                      }
+                    },
+                    {
+                      "value": "some",
+                      "label": {
+                        "en": "Know a little",
+                        "ko": "조금 알아요",
+                        "fr": "Quelques bases"
+                      }
+                    },
+                    {
+                      "value": "comfortable",
+                      "label": {
+                        "en": "Comfortable",
+                        "ko": "편한 편이에요",
+                        "fr": "À l'aise"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            "darkBackground": "#26201a"
+          },
+          {
+            "type": "card",
+            "background": "#e3ebf5",
+            "radius": 16,
+            "padding": 16,
+            "child": {
+              "type": "column",
+              "spacing": 8,
+              "children": [
+                {
+                  "type": "header",
+                  "size": "compact",
+                  "accent": "#2E7D6B",
+                  "icon": "refresh",
+                  "eyebrow": {
+                    "en": "START OVER",
+                    "ko": "처음부터 다시 설정 · 초안",
+                    "fr": "RECOMMENCER"
+                  },
+                  "title": {
+                    "en": "Reopen First time setup",
+                    "ko": "처음 안내 화면으로 돌아가기",
+                    "fr": "Rouvrir la configuration initiale"
+                  }
+                },
+                {
+                  "type": "row",
+                  "wrap": true,
+                  "spacing": 8,
+                  "children": [
+                    {
+                      "type": "button",
+                      "label": {
+                        "en": "Start over",
+                        "ko": "처음부터 다시 하기",
+                        "fr": "Recommencer"
+                      },
+                      "icon": "refresh",
+                      "variant": "outlined",
+                      "color": "#FFFFFF",
+                      "textColor": "#16181C",
+                      "borderColor": "#DCDFE4",
+                      "darkColor": "#181B20",
+                      "darkTextColor": "#ECEEF1",
+                      "darkBorderColor": "#2C3038",
+                      "action": {
+                        "chain": [
+                          {
+                            "fn": "setField",
+                            "args": {
+                              "table": "prefs",
+                              "id": "user",
+                              "column": "firstVisitDone",
+                              "value": false
+                            }
+                          },
+                          {
+                            "fn": "goto",
+                            "args": {
+                              "screen": "first_visit"
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "button",
+                      "showIf": {
+                        "table": "prefs",
+                        "id": "user",
+                        "column": "firstVisitDone",
+                        "equals": false
+                      },
+                      "label": {
+                        "en": "Undo",
+                        "ko": "되돌리기 (Undo)",
+                        "fr": "Annuler"
+                      },
+                      "icon": "undo",
+                      "variant": "filled",
+                      "color": "#2E7D6B",
+                      "textColor": "#FFFFFF",
+                      "darkColor": "#5CD6BC",
+                      "darkTextColor": "#0E1B18",
+                      "action": {
+                        "fn": "setField",
+                        "args": {
+                          "table": "prefs",
+                          "id": "user",
+                          "column": "firstVisitDone",
+                          "value": true
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            "darkBackground": "#1a2330"
+          },
+          {
+            "type": "card",
+            "background": "#d8eadb",
+            "radius": 16,
+            "padding": 16,
+            "child": {
+              "type": "column",
+              "spacing": 8,
+              "children": [
+                {
+                  "type": "header",
+                  "size": "compact",
+                  "accent": "#2E7D6B",
+                  "icon": "info",
+                  "eyebrow": {
+                    "en": "ⓘ ABOUT",
+                    "ko": "ⓘ 앱 소개 · 초안",
+                    "fr": "ⓘ À PROPOS"
+                  },
+                  "title": {
+                    "en": "ⓘ About Language Lessons",
+                    "ko": "ⓘ 언어 수업 소개",
+                    "fr": "ⓘ À propos de Leçons de langue"
+                  }
+                },
+                {
+                  "type": "text",
+                  "style": "body",
+                  "value": {
+                    "en": "DRAFT, not checked — All 10 lessons, 50 parts, 50 drill items, 10 short check items, weekly plan samples, history samples, and Korean wording are drafts waiting for human review. Fixed rules only — no AI features, nothing locks, streak is a suggestion never a rule, and nothing is sent anywhere.",
+                    "ko": "DRAFT, not checked — 모든 10개 수업, 50개 단계, 50개 연습 문항, 10개 확인 문항, 계획·기록 예시 및 한국어 문구는 사람 검수 전 초안입니다. 고정 규칙 기반이며 AI 기능과 외부 전송이 없고, 잠기는 수업도 없습니다.",
+                    "fr": "DRAFT, not checked — Les 10 leçons, 50 parties, 50 exercices, 10 tests courts, exemples de programme/historique et libellés coréens sont des brouillons avant relecture. Règles fixes uniquement, aucune IA, rien n'est envoyé."
+                  }
+                }
+              ]
+            },
+            "darkBackground": "#1a2a1e"
+          }
+        ]
+      }
+    }
+  }
+}

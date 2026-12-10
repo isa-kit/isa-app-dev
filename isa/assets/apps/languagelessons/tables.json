@@ -1,0 +1,58 @@
+{
+  "tables": [
+    {
+      "name": "pairs",
+      "label": "Language pairs",
+      "icon": "translate",
+      "description": "Supported language pairs (Korean to English first, English to French second) for first-time setup and switching."
+    },
+    {
+      "name": "lessons",
+      "label": "Lessons",
+      "icon": "account_tree",
+      "description": "Shared branching lesson table for both language pairs. Every row names its pair, string, prerequisite (after), and branch fork."
+    },
+    {
+      "name": "lesson_parts",
+      "label": "Lesson parts",
+      "icon": "view_list",
+      "description": "Five parts per lesson (rule, steps, example, drill, repeat), keyed by lessonId and pair."
+    },
+    {
+      "name": "drills",
+      "label": "Drill items",
+      "icon": "quiz",
+      "description": "Typed, read, listen (stand-in), and speak (stand-in) drill lines with meaning and expected answer, keyed by lessonId and pair."
+    },
+    {
+      "name": "placement_checks",
+      "label": "Short level check",
+      "icon": "fact_check",
+      "description": "Five short level-check items per language pair for the First time screen."
+    },
+    {
+      "name": "today_cards",
+      "label": "More on offer",
+      "icon": "auto_stories",
+      "description": "Calm review offers and suggestion cards for Today (sample draft state; nothing locks, zero guilt wording)."
+    },
+    {
+      "name": "plan_days",
+      "label": "Weekly plan",
+      "icon": "calendar_month",
+      "description": "Optional weekly plan sessions; dropping or skipping days never locks lessons."
+    },
+    {
+      "name": "history",
+      "label": "Finished lessons",
+      "icon": "history",
+      "description": "Completed lesson log with soft-clear and per-item Undo support."
+    },
+    {
+      "name": "prefs",
+      "label": "Preferences",
+      "icon": "settings",
+      "description": "Single-row local preferences for pair, level, optional plan state, history clear state, and kind streak suggestion."
+    }
+  ]
+}
