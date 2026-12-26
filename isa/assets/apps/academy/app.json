@@ -1,0 +1,14 @@
+{
+  "id": "academy",
+  "name": "Digital Education Academy",
+  "category": "Reference",
+  "description": "Four learning apps in one place: Language, Math, Music and Workout open as topics inside the academy. Draft lessons, not yet checked. Each topic keeps its own progress.",
+  "icon": "school",
+  "color": "#B5532B",
+  "devOnly": true,
+  "store": {
+    "type": "sqflite",
+    "namespace": "isan_academy"
+  },
+  "seedVersion": "2026-12-16.academy.1"
+}
