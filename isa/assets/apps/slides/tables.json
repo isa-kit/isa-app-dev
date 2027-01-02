@@ -1,0 +1,61 @@
+{
+  "tables": [
+    {
+      "name": "slides",
+      "label": {
+        "en": "Slides",
+        "ko": "슬라이드",
+        "zh": "幻灯片",
+        "hi": "स्लाइड",
+        "es": "Diapositivas",
+        "fr": "Diapositives",
+        "ar": "شرائح",
+        "pt": "Slides",
+        "ru": "Слайды",
+        "de": "Folien",
+        "ja": "スライド",
+        "tr": "Slaytlar",
+        "vi": "Trang chiếu",
+        "it": "Diapositive",
+        "fa": "اسلایدها",
+        "pl": "Slajdy",
+        "uk": "Слайди",
+        "nl": "Dia's",
+        "sv": "Bilder",
+        "cs": "Snímky",
+        "el": "Διαφάνειες"
+      },
+      "icon": "slideshow",
+      "description": "One row per slide: its order, its layout and the notes for the speaker."
+    },
+    {
+      "name": "slide_items",
+      "label": {
+        "en": "Boxes",
+        "ko": "상자",
+        "zh": "文本框",
+        "hi": "बॉक्स",
+        "es": "Cuadros",
+        "fr": "Zones",
+        "ar": "مربعات",
+        "pt": "Caixas",
+        "ru": "Блоки",
+        "de": "Felder",
+        "ja": "ボックス",
+        "tr": "Kutular",
+        "vi": "Hộp",
+        "it": "Caselle",
+        "fa": "کادرها",
+        "pl": "Pola",
+        "uk": "Блоки",
+        "nl": "Vakken",
+        "sv": "Rutor",
+        "cs": "Pole",
+        "el": "Πλαίσια"
+      },
+      "icon": "text_fields",
+      "hidden": true,
+      "description": "One row per box on a slide: where it is, how big its words are, and the words (the same text format Docs uses)."
+    }
+  ]
+}

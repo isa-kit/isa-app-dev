@@ -1,0 +1,55 @@
+{
+  "slides": [
+    {
+      "id": "slide_1",
+      "order": 1.0,
+      "layout": "title",
+      "notes": ""
+    }
+  ],
+  "slide_items": [
+    {
+      "id": "slide_1_title",
+      "slide": "slide_1",
+      "kind": "text",
+      "z": 1.0,
+      "role": "title",
+      "x": 120.0,
+      "y": 220.0,
+      "w": 1040.0,
+      "h": 130.0,
+      "size": 76.0,
+      "style": {
+        "bold": true
+      },
+      "body": [
+        {
+          "insert": "\n",
+          "attributes": {
+            "align": "center"
+          }
+        }
+      ]
+    },
+    {
+      "id": "slide_1_body",
+      "slide": "slide_1",
+      "kind": "text",
+      "z": 2.0,
+      "role": "body",
+      "x": 240.0,
+      "y": 375.0,
+      "w": 800.0,
+      "h": 70.0,
+      "size": 32.0,
+      "body": [
+        {
+          "insert": "\n",
+          "attributes": {
+            "align": "center"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "slides": [
+    {
+      "name": "id",
+      "type": "text"
+    },
+    {
+      "name": "order",
+      "type": "number",
+      "label": {
+        "en": "Order",
+        "ko": "순서",
+        "zh": "顺序",
+        "hi": "क्रम",
+        "es": "Orden",
+        "fr": "Ordre",
+        "ar": "الترتيب",
+        "pt": "Ordem",
+        "ru": "Порядок",
+        "de": "Reihenfolge",
+        "ja": "順序",
+        "tr": "Sıra",
+        "vi": "Thứ tự",
+        "it": "Ordine",
+        "fa": "ترتیب",
+        "pl": "Kolejność",
+        "uk": "Порядок",
+        "nl": "Volgorde",
+        "sv": "Ordning",
+        "cs": "Pořadí",
+        "el": "Σειρά"
+      }
+    },
+    {
+      "name": "layout",
+      "type": "text",
+      "label": {
+        "en": "Layout",
+        "ko": "레이아웃",
+        "zh": "版式",
+        "hi": "लेआउट",
+        "es": "Diseño",
+        "fr": "Disposition",
+        "ar": "التخطيط",
+        "pt": "Layout",
+        "ru": "Макет",
+        "de": "Layout",
+        "ja": "レイアウト",
+        "tr": "Düzen",
+        "vi": "Bố cục",
+        "it": "Layout",
+        "fa": "چیدمان",
+        "pl": "Układ",
+        "uk": "Макет",
+        "nl": "Indeling",
+        "sv": "Layout",
+        "cs": "Rozložení",
+        "el": "Διάταξη"
+      }
+    },
+    {
+      "name": "notes",
+      "type": "text",
+      "label": {
+        "en": "Notes",
+        "ko": "메모",
+        "zh": "备注",
+        "hi": "नोट्स",
+        "es": "Notas",
+        "fr": "Notes",
+        "ar": "ملاحظات",
+        "pt": "Notas",
+        "ru": "Заметки",
+        "de": "Notizen",
+        "ja": "メモ",
+        "tr": "Notlar",
+        "vi": "Ghi chú",
+        "it": "Note",
+        "fa": "یادداشت‌ها",
+        "pl": "Notatki",
+        "uk": "Нотатки",
+        "nl": "Notities",
+        "sv": "Anteckningar",
+        "cs": "Poznámky",
+        "el": "Σημειώσεις"
+      }
+    },
+    {
+      "name": "theme",
+      "type": "text",
+      "label": {
+        "en": "Theme",
+        "ko": "테마",
+        "zh": "主题",
+        "hi": "थीम",
+        "es": "Tema",
+        "fr": "Thème",
+        "ar": "السمة",
+        "pt": "Tema",
+        "ru": "Тема",
+        "de": "Design",
+        "ja": "テーマ",
+        "tr": "Tema",
+        "vi": "Chủ đề",
+        "it": "Tema",
+        "fa": "پوسته",
+        "pl": "Motyw",
+        "uk": "Тема",
+        "nl": "Thema",
+        "sv": "Tema",
+        "cs": "Motiv",
+        "el": "Θέμα"
+      }
+    },
+    {
+      "name": "background",
+      "type": "text",
+      "label": {
+        "en": "Background",
+        "ko": "배경",
+        "zh": "背景",
+        "hi": "पृष्ठभूमि",
+        "es": "Fondo",
+        "fr": "Arrière-plan",
+        "ar": "الخلفية",
+        "pt": "Fundo",
+        "ru": "Фон",
+        "de": "Hintergrund",
+        "ja": "背景",
+        "tr": "Arka plan",
+        "vi": "Nền",
+        "it": "Sfondo",
+        "fa": "پس‌زمینه",
+        "pl": "Tło",
+        "uk": "Тло",
+        "nl": "Achtergrond",
+        "sv": "Bakgrund",
+        "cs": "Pozadí",
+        "el": "Φόντο"
+      }
+    }
+  ],
+  "slide_items": [
+    {
+      "name": "id",
+      "type": "text"
+    },
+    {
+      "name": "slide",
+      "type": "text",
+      "hidden": true
+    },
+    {
+      "name": "kind",
+      "type": "text",
+      "hidden": true
+    },
+    {
+      "name": "role",
+      "type": "text",
+      "hidden": true
+    },
+    {
+      "name": "z",
+      "type": "number",
+      "hidden": true
+    },
+    {
+      "name": "x",
+      "type": "number",
+      "hidden": true
+    },
+    {
+      "name": "y",
+      "type": "number",
+      "hidden": true
+    },
+    {
+      "name": "w",
+      "type": "number",
+      "hidden": true
+    },
+    {
+      "name": "h",
+      "type": "number",
+      "hidden": true
+    },
+    {
+      "name": "size",
+      "type": "number",
+      "label": {
+        "en": "Text size",
+        "ko": "글자 크기",
+        "zh": "文字大小",
+        "hi": "टेक्स्ट का आकार",
+        "es": "Tamaño del texto",
+        "fr": "Taille du texte",
+        "ar": "حجم النص",
+        "pt": "Tamanho do texto",
+        "ru": "Размер текста",
+        "de": "Textgröße",
+        "ja": "文字サイズ",
+        "tr": "Metin boyutu",
+        "vi": "Cỡ chữ",
+        "it": "Dimensione del testo",
+        "fa": "اندازهٔ متن",
+        "pl": "Rozmiar tekstu",
+        "uk": "Розмір тексту",
+        "nl": "Tekstgrootte",
+        "sv": "Textstorlek",
+        "cs": "Velikost textu",
+        "el": "Μέγεθος κειμένου"
+      }
+    },
+    {
+      "name": "style",
+      "type": "json",
+      "hidden": true
+    },
+    {
+      "name": "body",
+      "type": "json",
+      "hidden": true
+    },
+    {
+      "name": "look",
+      "type": "json",
+      "hidden": true
+    },
+    {
+      "name": "angle",
+      "type": "number",
+      "hidden": true
+    },
+    {
+      "name": "group",
+      "type": "text",
+      "hidden": true
+    },
+    {
+      "name": "picture",
+      "type": "json",
+      "hidden": true
+    }
+  ]
+}

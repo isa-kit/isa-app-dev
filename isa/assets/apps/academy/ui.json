@@ -1,0 +1,1231 @@
+{
+  "app": {
+    "languages": [
+      "en",
+      "ko",
+      "zh",
+      "hi",
+      "es",
+      "fr",
+      "ar",
+      "pt",
+      "ru",
+      "de",
+      "ja",
+      "tr",
+      "vi",
+      "it",
+      "fa",
+      "pl",
+      "uk",
+      "nl",
+      "sv",
+      "cs",
+      "el"
+    ],
+    "translatable": true,
+    "appDataTools": false,
+    "title": {
+      "en": "Digital Education Academy",
+      "ko": "Digital Education Academy",
+      "zh": "Digital Education Academy",
+      "hi": "Digital Education Academy",
+      "es": "Digital Education Academy",
+      "fr": "Digital Education Academy",
+      "ar": "Digital Education Academy",
+      "pt": "Digital Education Academy",
+      "ru": "Digital Education Academy",
+      "de": "Digital Education Academy",
+      "ja": "Digital Education Academy",
+      "tr": "Digital Education Academy",
+      "vi": "Digital Education Academy",
+      "it": "Digital Education Academy",
+      "fa": "Digital Education Academy",
+      "pl": "Digital Education Academy",
+      "uk": "Digital Education Academy",
+      "nl": "Digital Education Academy",
+      "sv": "Digital Education Academy",
+      "cs": "Digital Education Academy",
+      "el": "Digital Education Academy"
+    },
+    "primaryColor": "#B5532B",
+    "theme": "minimal",
+    "maxContentWidth": 1100,
+    "sync": {
+      "pocketbase": false,
+      "drive": false,
+      "room": false,
+      "mesh": false
+    }
+  },
+  "nav": [
+    {
+      "id": "home",
+      "label": {
+        "en": "Academy",
+        "ko": "아카데미",
+        "zh": "学院",
+        "hi": "अकादमी",
+        "es": "Academia",
+        "fr": "Académie",
+        "ar": "الأكاديمية",
+        "pt": "Academia",
+        "ru": "Академия",
+        "de": "Akademie",
+        "ja": "アカデミー",
+        "tr": "Akademi",
+        "vi": "Học viện",
+        "it": "Accademia",
+        "fa": "آکادمی",
+        "pl": "Akademia",
+        "uk": "Академія",
+        "nl": "Academie",
+        "sv": "Akademi",
+        "cs": "Akademie",
+        "el": "Ακαδημία"
+      },
+      "icon": "school",
+      "screen": "home"
+    }
+  ],
+  "screens": {
+    "home": {
+      "title": {
+        "en": "Academy",
+        "ko": "아카데미",
+        "zh": "学院",
+        "hi": "अकादमी",
+        "es": "Academia",
+        "fr": "Académie",
+        "ar": "الأكاديمية",
+        "pt": "Academia",
+        "ru": "Академия",
+        "de": "Akademie",
+        "ja": "アカデミー",
+        "tr": "Akademi",
+        "vi": "Học viện",
+        "it": "Accademia",
+        "fa": "آکادمی",
+        "pl": "Akademia",
+        "uk": "Академія",
+        "nl": "Academie",
+        "sv": "Akademi",
+        "cs": "Akademie",
+        "el": "Ακαδημία"
+      },
+      "body": {
+        "type": "column",
+        "scroll": true,
+        "spacing": 16,
+        "padding": 16,
+        "crossAxis": "stretch",
+        "children": [
+          {
+            "type": "header",
+            "size": "standard",
+            "icon": "auto_stories",
+            "accent": "#C4622D",
+            "title": {
+              "en": "Digital Education Academy",
+              "ko": "Digital Education Academy",
+              "zh": "Digital Education Academy",
+              "hi": "Digital Education Academy",
+              "es": "Digital Education Academy",
+              "fr": "Digital Education Academy",
+              "ar": "Digital Education Academy",
+              "pt": "Digital Education Academy",
+              "ru": "Digital Education Academy",
+              "de": "Digital Education Academy",
+              "ja": "Digital Education Academy",
+              "tr": "Digital Education Academy",
+              "vi": "Digital Education Academy",
+              "it": "Digital Education Academy",
+              "fa": "Digital Education Academy",
+              "pl": "Digital Education Academy",
+              "uk": "Digital Education Academy",
+              "nl": "Digital Education Academy",
+              "sv": "Digital Education Academy",
+              "cs": "Digital Education Academy",
+              "el": "Digital Education Academy"
+            },
+            "subtitle": {
+              "en": "Four learning apps in one place. Pick a topic to open it here.",
+              "ko": "학습 앱 네 개를 한곳에. 주제를 고르면 여기에서 열립니다.",
+              "zh": "四个学习应用集于一处。选择一个主题，即可在此打开。",
+              "hi": "चार सीखने वाले ऐप एक ही जगह। कोई विषय चुनें, वह यहीं खुलेगा।",
+              "es": "Cuatro apps de aprendizaje en un solo lugar. Elige un tema y se abre aquí.",
+              "fr": "Quatre applications d'apprentissage au même endroit. Choisissez un thème : il s'ouvre ici.",
+              "ar": "أربعة تطبيقات تعليمية في مكان واحد. اختر موضوعًا ليُفتح هنا.",
+              "pt": "Quatro apps de aprendizado em um só lugar. Escolha um tema e ele abre aqui.",
+              "ru": "Четыре учебных приложения в одном месте. Выберите тему, и она откроется здесь.",
+              "de": "Vier Lern-Apps an einem Ort. Wähle ein Thema, und es öffnet sich hier.",
+              "ja": "4つの学習アプリをひとつに。トピックを選ぶと、ここで開きます。",
+              "tr": "Dört öğrenme uygulaması tek yerde. Bir konu seç, burada açılsın.",
+              "vi": "Bốn ứng dụng học tập ở một nơi. Chọn một chủ đề để mở ngay tại đây.",
+              "it": "Quattro app di apprendimento in un unico posto. Scegli un argomento e si apre qui.",
+              "fa": "چهار برنامهٔ یادگیری در یک جا. موضوعی را انتخاب کنید تا همین‌جا باز شود.",
+              "pl": "Cztery aplikacje do nauki w jednym miejscu. Wybierz temat, a otworzy się tutaj.",
+              "uk": "Чотири навчальні застосунки в одному місці. Оберіть тему, і вона відкриється тут.",
+              "nl": "Vier leer-apps op één plek. Kies een onderwerp en het opent hier.",
+              "sv": "Fyra inlärningsappar på ett ställe. Välj ett ämne så öppnas det här.",
+              "cs": "Čtyři výukové aplikace na jednom místě. Vyberte téma a otevře se tady.",
+              "el": "Τέσσερις εφαρμογές μάθησης σε ένα μέρος. Διάλεξε θέμα και ανοίγει εδώ."
+            }
+          },
+          {
+            "type": "text",
+            "style": "title",
+            "weight": "bold",
+            "padding": 0,
+            "value": {
+              "en": "Topics",
+              "ko": "주제",
+              "zh": "主题",
+              "hi": "विषय",
+              "es": "Temas",
+              "fr": "Thèmes",
+              "ar": "المواضيع",
+              "pt": "Temas",
+              "ru": "Темы",
+              "de": "Themen",
+              "ja": "トピック",
+              "tr": "Konular",
+              "vi": "Chủ đề",
+              "it": "Argomenti",
+              "fa": "موضوع‌ها",
+              "pl": "Tematy",
+              "uk": "Теми",
+              "nl": "Onderwerpen",
+              "sv": "Ämnen",
+              "cs": "Témata",
+              "el": "Θέματα"
+            },
+            "gapBefore": 8
+          },
+          {
+            "type": "row",
+            "stackBelow": 900,
+            "stackGap": 12,
+            "children": [
+              {
+                "type": "column",
+                "expand": true,
+                "border": true,
+                "radius": 16,
+                "padding": 12,
+                "spacing": 8,
+                "crossAxis": "stretch",
+                "children": [
+                  {
+                    "type": "header",
+                    "size": "compact",
+                    "icon": "translate",
+                    "accent": "#35967F",
+                    "title": {
+                      "en": "Language",
+                      "ko": "언어",
+                      "zh": "语言",
+                      "hi": "भाषा",
+                      "es": "Idioma",
+                      "fr": "Langue",
+                      "ar": "اللغة",
+                      "pt": "Idioma",
+                      "ru": "Язык",
+                      "de": "Sprache",
+                      "ja": "語学",
+                      "tr": "Dil",
+                      "vi": "Ngôn ngữ",
+                      "it": "Lingua",
+                      "fa": "زبان",
+                      "pl": "Język",
+                      "uk": "Мова",
+                      "nl": "Taal",
+                      "sv": "Språk",
+                      "cs": "Jazyk",
+                      "el": "Γλώσσα"
+                    },
+                    "subtitle": {
+                      "en": "Everyday phrases in English, Korean, French, German and Japanese.",
+                      "ko": "영어, 한국어, 프랑스어, 독일어, 일본어 일상 표현.",
+                      "zh": "英语、韩语、法语、德语和日语的日常用语。",
+                      "hi": "अंग्रेज़ी, कोरियाई, फ़्रेंच, जर्मन और जापानी के रोज़मर्रा के वाक्य।",
+                      "es": "Frases cotidianas en inglés, coreano, francés, alemán y japonés.",
+                      "fr": "Phrases du quotidien en anglais, coréen, français, allemand et japonais.",
+                      "ar": "عبارات يومية بالإنجليزية والكورية والفرنسية والألمانية واليابانية.",
+                      "pt": "Frases do dia a dia em inglês, coreano, francês, alemão e japonês.",
+                      "ru": "Повседневные фразы на английском, корейском, французском, немецком и японском.",
+                      "de": "Alltagssätze auf Englisch, Koreanisch, Französisch, Deutsch und Japanisch.",
+                      "ja": "英語・韓国語・フランス語・ドイツ語・日本語の日常フレーズ。",
+                      "tr": "İngilizce, Korece, Fransızca, Almanca ve Japonca günlük ifadeler.",
+                      "vi": "Câu nói hằng ngày bằng tiếng Anh, Hàn, Pháp, Đức và Nhật.",
+                      "it": "Frasi quotidiane in inglese, coreano, francese, tedesco e giapponese.",
+                      "fa": "عبارت‌های روزمره به انگلیسی، کره‌ای، فرانسوی، آلمانی و ژاپنی.",
+                      "pl": "Codzienne zwroty po angielsku, koreańsku, francusku, niemiecku i japońsku.",
+                      "uk": "Повсякденні фрази англійською, корейською, французькою, німецькою та японською.",
+                      "nl": "Alledaagse zinnen in het Engels, Koreaans, Frans, Duits en Japans.",
+                      "sv": "Vardagsfraser på engelska, koreanska, franska, tyska och japanska.",
+                      "cs": "Každodenní fráze v angličtině, korejštině, francouzštině, němčině a japonštině.",
+                      "el": "Καθημερινές φράσεις στα αγγλικά, κορεατικά, γαλλικά, γερμανικά και ιαπωνικά."
+                    }
+                  },
+                  {
+                    "type": "button",
+                    "variant": "tonal",
+                    "dense": false,
+                    "label": {
+                      "en": "Open Language",
+                      "ko": "언어 열기",
+                      "zh": "打开语言",
+                      "hi": "भाषा खोलें",
+                      "es": "Abrir Idioma",
+                      "fr": "Ouvrir Langue",
+                      "ar": "افتح اللغة",
+                      "pt": "Abrir Idioma",
+                      "ru": "Открыть: Язык",
+                      "de": "Sprache öffnen",
+                      "ja": "語学を開く",
+                      "tr": "Dil aç",
+                      "vi": "Mở Ngôn ngữ",
+                      "it": "Apri Lingua",
+                      "fa": "باز کردن زبان",
+                      "pl": "Otwórz: Język",
+                      "uk": "Відкрити: Мова",
+                      "nl": "Open Taal",
+                      "sv": "Öppna Språk",
+                      "cs": "Otevřít: Jazyk",
+                      "el": "Άνοιγμα: Γλώσσα"
+                    },
+                    "action": {
+                      "fn": "goto",
+                      "args": {
+                        "screen": "topic_language"
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "column",
+                "expand": true,
+                "border": true,
+                "radius": 16,
+                "padding": 12,
+                "spacing": 8,
+                "crossAxis": "stretch",
+                "children": [
+                  {
+                    "type": "header",
+                    "size": "compact",
+                    "icon": "scatter_plot",
+                    "accent": "#5B7BE0",
+                    "title": {
+                      "en": "Math",
+                      "ko": "수학",
+                      "zh": "数学",
+                      "hi": "गणित",
+                      "es": "Matemáticas",
+                      "fr": "Maths",
+                      "ar": "الرياضيات",
+                      "pt": "Matemática",
+                      "ru": "Математика",
+                      "de": "Mathe",
+                      "ja": "数学",
+                      "tr": "Matematik",
+                      "vi": "Toán",
+                      "it": "Matematica",
+                      "fa": "ریاضی",
+                      "pl": "Matematyka",
+                      "uk": "Математика",
+                      "nl": "Wiskunde",
+                      "sv": "Matte",
+                      "cs": "Matematika",
+                      "el": "Μαθηματικά"
+                    },
+                    "subtitle": {
+                      "en": "A map of math ideas, with a little practice each day.",
+                      "ko": "수학 개념 지도와 매일 조금씩 하는 연습.",
+                      "zh": "一张数学概念地图，每天做一点练习。",
+                      "hi": "गणित के विचारों का नक्शा, रोज़ थोड़े अभ्यास के साथ।",
+                      "es": "Un mapa de ideas matemáticas, con un poco de práctica cada día.",
+                      "fr": "Une carte des idées mathématiques, avec un peu de pratique chaque jour.",
+                      "ar": "خريطة لأفكار الرياضيات، مع قليل من التمرين كل يوم.",
+                      "pt": "Um mapa de ideias de matemática, com um pouco de prática por dia.",
+                      "ru": "Карта математических идей и немного практики каждый день.",
+                      "de": "Eine Karte mathematischer Ideen, mit etwas Übung jeden Tag.",
+                      "ja": "数学のアイデアの地図と、毎日少しずつの練習。",
+                      "tr": "Matematik fikirlerinin haritası, her gün biraz alıştırmayla.",
+                      "vi": "Bản đồ các ý tưởng toán học, luyện tập một chút mỗi ngày.",
+                      "it": "Una mappa di idee matematiche, con un po' di pratica ogni giorno.",
+                      "fa": "نقشه‌ای از ایده‌های ریاضی، با کمی تمرین هر روز.",
+                      "pl": "Mapa pojęć matematycznych i trochę ćwiczeń każdego dnia.",
+                      "uk": "Карта математичних ідей і трохи практики щодня.",
+                      "nl": "Een kaart van wiskunde-ideeën, met elke dag een beetje oefening.",
+                      "sv": "En karta över matteidéer, med lite övning varje dag.",
+                      "cs": "Mapa matematických myšlenek a každý den trochu procvičování.",
+                      "el": "Ένας χάρτης μαθηματικών ιδεών, με λίγη εξάσκηση κάθε μέρα."
+                    }
+                  },
+                  {
+                    "type": "button",
+                    "variant": "tonal",
+                    "dense": false,
+                    "label": {
+                      "en": "Open Math",
+                      "ko": "수학 열기",
+                      "zh": "打开数学",
+                      "hi": "गणित खोलें",
+                      "es": "Abrir Matemáticas",
+                      "fr": "Ouvrir Maths",
+                      "ar": "افتح الرياضيات",
+                      "pt": "Abrir Matemática",
+                      "ru": "Открыть: Математика",
+                      "de": "Mathe öffnen",
+                      "ja": "数学を開く",
+                      "tr": "Matematik aç",
+                      "vi": "Mở Toán",
+                      "it": "Apri Matematica",
+                      "fa": "باز کردن ریاضی",
+                      "pl": "Otwórz: Matematyka",
+                      "uk": "Відкрити: Математика",
+                      "nl": "Open Wiskunde",
+                      "sv": "Öppna Matte",
+                      "cs": "Otevřít: Matematika",
+                      "el": "Άνοιγμα: Μαθηματικά"
+                    },
+                    "action": {
+                      "fn": "goto",
+                      "args": {
+                        "screen": "topic_math"
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "stackBelow": 900,
+            "stackGap": 12,
+            "children": [
+              {
+                "type": "column",
+                "expand": true,
+                "border": true,
+                "radius": 16,
+                "padding": 12,
+                "spacing": 8,
+                "crossAxis": "stretch",
+                "children": [
+                  {
+                    "type": "header",
+                    "size": "compact",
+                    "icon": "play_circle",
+                    "accent": "#8765E0",
+                    "title": {
+                      "en": "Music",
+                      "ko": "음악",
+                      "zh": "音乐",
+                      "hi": "संगीत",
+                      "es": "Música",
+                      "fr": "Musique",
+                      "ar": "الموسيقى",
+                      "pt": "Música",
+                      "ru": "Музыка",
+                      "de": "Musik",
+                      "ja": "音楽",
+                      "tr": "Müzik",
+                      "vi": "Âm nhạc",
+                      "it": "Musica",
+                      "fa": "موسیقی",
+                      "pl": "Muzyka",
+                      "uk": "Музика",
+                      "nl": "Muziek",
+                      "sv": "Musik",
+                      "cs": "Hudba",
+                      "el": "Μουσική"
+                    },
+                    "subtitle": {
+                      "en": "Short music lessons and drills on a map you move along.",
+                      "ko": "지도를 따라가며 하는 짧은 음악 수업과 연습.",
+                      "zh": "沿着地图前进的简短音乐课和练习。",
+                      "hi": "एक नक्शे पर आगे बढ़ते हुए छोटे संगीत पाठ और अभ्यास।",
+                      "es": "Lecciones y ejercicios cortos de música en un mapa que vas recorriendo.",
+                      "fr": "De courtes leçons et exercices de musique sur une carte que l'on parcourt.",
+                      "ar": "دروس وتمارين موسيقية قصيرة على خريطة تتقدّم فيها.",
+                      "pt": "Aulas e exercícios curtos de música num mapa que você percorre.",
+                      "ru": "Короткие уроки и упражнения по музыке на карте, по которой вы продвигаетесь.",
+                      "de": "Kurze Musiklektionen und Übungen auf einer Karte, die du entlanggehst.",
+                      "ja": "地図に沿って進む、短い音楽レッスンと練習。",
+                      "tr": "İlerlediğiniz bir harita üzerinde kısa müzik dersleri ve alıştırmalar.",
+                      "vi": "Bài học và bài luyện nhạc ngắn trên một bản đồ bạn đi dần qua.",
+                      "it": "Brevi lezioni ed esercizi di musica su una mappa da percorrere.",
+                      "fa": "درس‌ها و تمرین‌های کوتاه موسیقی روی نقشه‌ای که در آن پیش می‌روید.",
+                      "pl": "Krótkie lekcje i ćwiczenia muzyczne na mapie, po której idziesz dalej.",
+                      "uk": "Короткі уроки та вправи з музики на карті, якою ви рухаєтеся.",
+                      "nl": "Korte muzieklessen en oefeningen op een kaart die je volgt.",
+                      "sv": "Korta musiklektioner och övningar på en karta du går vidare längs.",
+                      "cs": "Krátké hudební lekce a cvičení na mapě, po které postupujete.",
+                      "el": "Σύντομα μαθήματα και ασκήσεις μουσικής σε έναν χάρτη που προχωράς."
+                    }
+                  },
+                  {
+                    "type": "button",
+                    "variant": "tonal",
+                    "dense": false,
+                    "label": {
+                      "en": "Open Music",
+                      "ko": "음악 열기",
+                      "zh": "打开音乐",
+                      "hi": "संगीत खोलें",
+                      "es": "Abrir Música",
+                      "fr": "Ouvrir Musique",
+                      "ar": "افتح الموسيقى",
+                      "pt": "Abrir Música",
+                      "ru": "Открыть: Музыка",
+                      "de": "Musik öffnen",
+                      "ja": "音楽を開く",
+                      "tr": "Müzik aç",
+                      "vi": "Mở Âm nhạc",
+                      "it": "Apri Musica",
+                      "fa": "باز کردن موسیقی",
+                      "pl": "Otwórz: Muzyka",
+                      "uk": "Відкрити: Музика",
+                      "nl": "Open Muziek",
+                      "sv": "Öppna Musik",
+                      "cs": "Otevřít: Hudba",
+                      "el": "Άνοιγμα: Μουσική"
+                    },
+                    "action": {
+                      "fn": "goto",
+                      "args": {
+                        "screen": "topic_music"
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "column",
+                "expand": true,
+                "border": true,
+                "radius": 16,
+                "padding": 12,
+                "spacing": 8,
+                "crossAxis": "stretch",
+                "children": [
+                  {
+                    "type": "header",
+                    "size": "compact",
+                    "icon": "monitor_heart",
+                    "accent": "#E2543D",
+                    "title": {
+                      "en": "Workout",
+                      "ko": "운동",
+                      "zh": "健身",
+                      "hi": "वर्कआउट",
+                      "es": "Entrenamiento",
+                      "fr": "Entraînement",
+                      "ar": "التمارين",
+                      "pt": "Treino",
+                      "ru": "Тренировки",
+                      "de": "Training",
+                      "ja": "トレーニング",
+                      "tr": "Antrenman",
+                      "vi": "Tập luyện",
+                      "it": "Allenamento",
+                      "fa": "تمرین",
+                      "pl": "Trening",
+                      "uk": "Тренування",
+                      "nl": "Training",
+                      "sv": "Träning",
+                      "cs": "Cvičení",
+                      "el": "Προπόνηση"
+                    },
+                    "subtitle": {
+                      "en": "A workout for today and a map of moves to grow into.",
+                      "ko": "오늘의 운동과 차근차근 익혀 갈 동작 지도.",
+                      "zh": "今天的训练，以及一张逐步掌握动作的地图。",
+                      "hi": "आज की कसरत और आगे सीखने वाली गतिविधियों का नक्शा।",
+                      "es": "Un entrenamiento para hoy y un mapa de movimientos para ir progresando.",
+                      "fr": "Un entraînement pour aujourd'hui et une carte de mouvements pour progresser.",
+                      "ar": "تمرين لليوم وخريطة حركات تتقدّم فيها.",
+                      "pt": "Um treino para hoje e um mapa de movimentos para ir evoluindo.",
+                      "ru": "Тренировка на сегодня и карта движений, которые можно осваивать дальше.",
+                      "de": "Ein Training für heute und eine Karte von Übungen, in die du hineinwächst.",
+                      "ja": "今日のトレーニングと、少しずつ身につける動きの地図。",
+                      "tr": "Bugün için bir antrenman ve geliştirebileceğiniz hareketlerin haritası.",
+                      "vi": "Bài tập cho hôm nay và bản đồ các động tác để tiến bộ dần.",
+                      "it": "Un allenamento per oggi e una mappa di movimenti in cui crescere.",
+                      "fa": "تمرینی برای امروز و نقشه‌ای از حرکت‌ها برای پیشرفت.",
+                      "pl": "Trening na dziś i mapa ruchów, w które możesz się rozwijać.",
+                      "uk": "Тренування на сьогодні й карта рухів, які можна опановувати далі.",
+                      "nl": "Een training voor vandaag en een kaart met bewegingen om in te groeien.",
+                      "sv": "Ett träningspass för i dag och en karta med rörelser att växa in i.",
+                      "cs": "Trénink na dnešek a mapa cviků, do kterých můžete dorůst.",
+                      "el": "Μια προπόνηση για σήμερα και ένας χάρτης κινήσεων για να προοδεύεις."
+                    }
+                  },
+                  {
+                    "type": "button",
+                    "variant": "tonal",
+                    "dense": false,
+                    "label": {
+                      "en": "Open Workout",
+                      "ko": "운동 열기",
+                      "zh": "打开健身",
+                      "hi": "वर्कआउट खोलें",
+                      "es": "Abrir Entrenamiento",
+                      "fr": "Ouvrir Entraînement",
+                      "ar": "افتح التمارين",
+                      "pt": "Abrir Treino",
+                      "ru": "Открыть: Тренировки",
+                      "de": "Training öffnen",
+                      "ja": "トレーニングを開く",
+                      "tr": "Antrenman aç",
+                      "vi": "Mở Tập luyện",
+                      "it": "Apri Allenamento",
+                      "fa": "باز کردن تمرین",
+                      "pl": "Otwórz: Trening",
+                      "uk": "Відкрити: Тренування",
+                      "nl": "Open Training",
+                      "sv": "Öppna Träning",
+                      "cs": "Otevřít: Cvičení",
+                      "el": "Άνοιγμα: Προπόνηση"
+                    },
+                    "action": {
+                      "fn": "goto",
+                      "args": {
+                        "screen": "topic_workout"
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "column",
+            "border": true,
+            "radius": 16,
+            "padding": 16,
+            "spacing": 8,
+            "children": [
+              {
+                "type": "text",
+                "style": "subtitle",
+                "weight": "bold",
+                "padding": 0,
+                "value": {
+                  "en": "About this academy",
+                  "ko": "이 아카데미 소개",
+                  "zh": "关于本学院",
+                  "hi": "इस अकादमी के बारे में",
+                  "es": "Acerca de esta academia",
+                  "fr": "À propos de cette académie",
+                  "ar": "عن هذه الأكاديمية",
+                  "pt": "Sobre esta academia",
+                  "ru": "Об этой академии",
+                  "de": "Über diese Akademie",
+                  "ja": "このアカデミーについて",
+                  "tr": "Bu akademi hakkında",
+                  "vi": "Giới thiệu học viện",
+                  "it": "Informazioni sull'accademia",
+                  "fa": "دربارهٔ این آکادمی",
+                  "pl": "O tej akademii",
+                  "uk": "Про цю академію",
+                  "nl": "Over deze academie",
+                  "sv": "Om den här akademin",
+                  "cs": "O této akademii",
+                  "el": "Σχετικά με αυτή την ακαδημία"
+                }
+              },
+              {
+                "type": "text",
+                "style": "body",
+                "padding": 0,
+                "value": {
+                  "en": "The topics are drafts: their lessons and exercises are not yet checked.",
+                  "ko": "주제는 초안입니다. 수업과 연습은 아직 검수 전입니다.",
+                  "zh": "这些主题都是草稿：课程和练习尚未经过审核。",
+                  "hi": "ये विषय ड्राफ़्ट हैं: इनके पाठ और अभ्यास अभी जाँचे नहीं गए हैं।",
+                  "es": "Los temas son borradores: sus lecciones y ejercicios aún no están revisados.",
+                  "fr": "Les thèmes sont des brouillons : leurs leçons et exercices ne sont pas encore vérifiés.",
+                  "ar": "المواضيع مسودات: دروسها وتمارينها لم تُراجَع بعد.",
+                  "pt": "Os temas são rascunhos: as lições e os exercícios ainda não foram revisados.",
+                  "ru": "Темы пока черновики: уроки и упражнения ещё не проверены.",
+                  "de": "Die Themen sind Entwürfe: Lektionen und Übungen sind noch nicht geprüft.",
+                  "ja": "トピックは草稿です。レッスンと練習問題はまだ確認されていません。",
+                  "tr": "Konular taslaktır: dersler ve alıştırmalar henüz kontrol edilmedi.",
+                  "vi": "Các chủ đề còn là bản nháp: bài học và bài tập chưa được kiểm tra.",
+                  "it": "Gli argomenti sono bozze: lezioni ed esercizi non sono ancora stati verificati.",
+                  "fa": "موضوع‌ها پیش‌نویس هستند: درس‌ها و تمرین‌ها هنوز بررسی نشده‌اند.",
+                  "pl": "Tematy to wersje robocze: lekcje i ćwiczenia nie zostały jeszcze sprawdzone.",
+                  "uk": "Теми поки що чернетки: уроки та вправи ще не перевірені.",
+                  "nl": "De onderwerpen zijn concepten: lessen en oefeningen zijn nog niet gecontroleerd.",
+                  "sv": "Ämnena är utkast: lektioner och övningar är ännu inte kontrollerade.",
+                  "cs": "Témata jsou koncepty: lekce a cvičení zatím nebyly zkontrolovány.",
+                  "el": "Τα θέματα είναι πρόχειρα: τα μαθήματα και οι ασκήσεις δεν έχουν ελεγχθεί ακόμη."
+                }
+              },
+              {
+                "type": "text",
+                "style": "body",
+                "padding": 0,
+                "value": {
+                  "en": "Each topic keeps its own progress, the same whether you open it here or on its own.",
+                  "ko": "각 주제는 진행 기록을 따로 보관하며, 여기서 열든 단독으로 열든 같습니다.",
+                  "zh": "每个主题各自保存进度，无论在此打开还是单独打开，内容都一样。",
+                  "hi": "हर विषय अपनी प्रगति अलग रखता है, चाहे आप उसे यहाँ खोलें या अकेले।",
+                  "es": "Cada tema guarda su propio progreso, igual si lo abres aquí o por separado.",
+                  "fr": "Chaque thème garde sa propre progression, identique qu'on l'ouvre ici ou seul.",
+                  "ar": "يحتفظ كل موضوع بتقدمه الخاص، وهو نفسه سواء فتحته هنا أو منفردًا.",
+                  "pt": "Cada tema guarda o próprio progresso, igual abrindo aqui ou separadamente.",
+                  "ru": "Каждая тема хранит свой прогресс, одинаковый, откроете вы её здесь или отдельно.",
+                  "de": "Jedes Thema speichert seinen eigenen Fortschritt, hier oder einzeln geöffnet ist er derselbe.",
+                  "ja": "進み具合はトピックごとに保存され、ここで開いても単独で開いても同じです。",
+                  "tr": "Her konu kendi ilerlemesini tutar; burada da tek başına da açsan aynıdır.",
+                  "vi": "Mỗi chủ đề giữ tiến độ riêng, giống nhau dù mở tại đây hay mở riêng.",
+                  "it": "Ogni argomento conserva i propri progressi, uguali sia che lo apri qui sia da solo.",
+                  "fa": "هر موضوع پیشرفت خودش را نگه می‌دارد و فرقی ندارد اینجا باز شود یا جداگانه.",
+                  "pl": "Każdy temat zachowuje własny postęp, taki sam po otwarciu tutaj i osobno.",
+                  "uk": "Кожна тема зберігає власний прогрес, однаковий і тут, і окремо.",
+                  "nl": "Elk onderwerp bewaart zijn eigen voortgang, hetzelfde of je het hier of apart opent.",
+                  "sv": "Varje ämne sparar sina egna framsteg, lika oavsett om du öppnar det här eller separat.",
+                  "cs": "Každé téma si drží vlastní pokrok, stejný ať ho otevřete tady, nebo samostatně.",
+                  "el": "Κάθε θέμα κρατά τη δική του πρόοδο, ίδια είτε το ανοίξεις εδώ είτε ξεχωριστά."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "topic_language": {
+      "title": {
+        "en": "Language",
+        "ko": "언어",
+        "zh": "语言",
+        "hi": "भाषा",
+        "es": "Idioma",
+        "fr": "Langue",
+        "ar": "اللغة",
+        "pt": "Idioma",
+        "ru": "Язык",
+        "de": "Sprache",
+        "ja": "語学",
+        "tr": "Dil",
+        "vi": "Ngôn ngữ",
+        "it": "Lingua",
+        "fa": "زبان",
+        "pl": "Język",
+        "uk": "Мова",
+        "nl": "Taal",
+        "sv": "Språk",
+        "cs": "Jazyk",
+        "el": "Γλώσσα"
+      },
+      "body": {
+        "type": "column",
+        "children": [
+          {
+            "type": "embed",
+            "appletId": "languagelessons",
+            "screen": "home",
+            "height": "fill"
+          }
+        ]
+      }
+    },
+    "topic_math": {
+      "title": {
+        "en": "Math",
+        "ko": "수학",
+        "zh": "数学",
+        "hi": "गणित",
+        "es": "Matemáticas",
+        "fr": "Maths",
+        "ar": "الرياضيات",
+        "pt": "Matemática",
+        "ru": "Математика",
+        "de": "Mathe",
+        "ja": "数学",
+        "tr": "Matematik",
+        "vi": "Toán",
+        "it": "Matematica",
+        "fa": "ریاضی",
+        "pl": "Matematyka",
+        "uk": "Математика",
+        "nl": "Wiskunde",
+        "sv": "Matte",
+        "cs": "Matematika",
+        "el": "Μαθηματικά"
+      },
+      "body": {
+        "type": "segments",
+        "id": "seg_math",
+        "fill": true,
+        "trailing": {
+          "type": "row",
+          "children": []
+        },
+        "selectedColor": "#3559C7",
+        "selectedTextColor": "#FFFFFF",
+        "darkSelectedColor": "#9DB4FF",
+        "darkSelectedTextColor": "#10131A",
+        "segments": [
+          {
+            "label": {
+              "en": "Learn",
+              "ko": "배우기",
+              "zh": "学习",
+              "hi": "सीखें",
+              "es": "Aprender",
+              "fr": "Apprendre",
+              "ar": "تعلّم",
+              "pt": "Aprender",
+              "ru": "Учиться",
+              "de": "Lernen",
+              "ja": "学ぶ",
+              "tr": "Öğren",
+              "vi": "Học",
+              "it": "Impara",
+              "fa": "یادگیری",
+              "pl": "Nauka",
+              "uk": "Навчання",
+              "nl": "Leren",
+              "sv": "Lär dig",
+              "cs": "Učit se",
+              "el": "Μάθηση"
+            },
+            "child": {
+              "type": "column",
+              "maxWidth": 900,
+              "children": [
+                {
+                  "type": "embed",
+                  "appletId": "mathlearn",
+                  "screen": "learn",
+                  "height": "fill"
+                }
+              ]
+            }
+          },
+          {
+            "label": {
+              "en": "Math Learn",
+              "ko": "Math Learn",
+              "zh": "Math Learn",
+              "hi": "Math Learn",
+              "es": "Math Learn",
+              "fr": "Math Learn",
+              "ar": "Math Learn",
+              "pt": "Math Learn",
+              "ru": "Math Learn",
+              "de": "Math Learn",
+              "ja": "Math Learn",
+              "tr": "Math Learn",
+              "vi": "Math Learn",
+              "it": "Math Learn",
+              "fa": "Math Learn",
+              "pl": "Math Learn",
+              "uk": "Math Learn",
+              "nl": "Math Learn",
+              "sv": "Math Learn",
+              "cs": "Math Learn",
+              "el": "Math Learn"
+            },
+            "child": {
+              "type": "column",
+              "maxWidth": 900,
+              "children": [
+                {
+                  "type": "embed",
+                  "appletId": "mathlearn",
+                  "screen": "home",
+                  "height": "fill"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "topic_music": {
+      "title": {
+        "en": "Music",
+        "ko": "음악",
+        "zh": "音乐",
+        "hi": "संगीत",
+        "es": "Música",
+        "fr": "Musique",
+        "ar": "الموسيقى",
+        "pt": "Música",
+        "ru": "Музыка",
+        "de": "Musik",
+        "ja": "音楽",
+        "tr": "Müzik",
+        "vi": "Âm nhạc",
+        "it": "Musica",
+        "fa": "موسیقی",
+        "pl": "Muzyka",
+        "uk": "Музика",
+        "nl": "Muziek",
+        "sv": "Musik",
+        "cs": "Hudba",
+        "el": "Μουσική"
+      },
+      "body": {
+        "type": "segments",
+        "id": "seg_music",
+        "fill": true,
+        "trailing": {
+          "type": "row",
+          "children": []
+        },
+        "selectedColor": "#6D4BC2",
+        "selectedTextColor": "#FFFFFF",
+        "darkSelectedColor": "#C7B4FF",
+        "darkSelectedTextColor": "#10131A",
+        "segments": [
+          {
+            "label": {
+              "en": "Learn",
+              "ko": "배우기",
+              "zh": "学习",
+              "hi": "सीखें",
+              "es": "Aprender",
+              "fr": "Apprendre",
+              "ar": "تعلّم",
+              "pt": "Aprender",
+              "ru": "Учиться",
+              "de": "Lernen",
+              "ja": "学ぶ",
+              "tr": "Öğren",
+              "vi": "Học",
+              "it": "Impara",
+              "fa": "یادگیری",
+              "pl": "Nauka",
+              "uk": "Навчання",
+              "nl": "Leren",
+              "sv": "Lär dig",
+              "cs": "Učit se",
+              "el": "Μάθηση"
+            },
+            "child": {
+              "type": "column",
+              "maxWidth": 1100,
+              "children": [
+                {
+                  "type": "embed",
+                  "appletId": "musicmaker",
+                  "screen": "learn",
+                  "height": "fill"
+                }
+              ]
+            }
+          },
+          {
+            "label": {
+              "en": "Music Bench",
+              "ko": "Music Bench",
+              "zh": "Music Bench",
+              "hi": "Music Bench",
+              "es": "Music Bench",
+              "fr": "Music Bench",
+              "ar": "Music Bench",
+              "pt": "Music Bench",
+              "ru": "Music Bench",
+              "de": "Music Bench",
+              "ja": "Music Bench",
+              "tr": "Music Bench",
+              "vi": "Music Bench",
+              "it": "Music Bench",
+              "fa": "Music Bench",
+              "pl": "Music Bench",
+              "uk": "Music Bench",
+              "nl": "Music Bench",
+              "sv": "Music Bench",
+              "cs": "Music Bench",
+              "el": "Music Bench"
+            },
+            "child": {
+              "type": "column",
+              "maxWidth": 1100,
+              "children": [
+                {
+                  "type": "embed",
+                  "appletId": "musicmaker",
+                  "screen": "home",
+                  "height": "fill"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "topic_workout": {
+      "title": {
+        "en": "Workout",
+        "ko": "운동",
+        "zh": "健身",
+        "hi": "वर्कआउट",
+        "es": "Entrenamiento",
+        "fr": "Entraînement",
+        "ar": "التمارين",
+        "pt": "Treino",
+        "ru": "Тренировки",
+        "de": "Training",
+        "ja": "トレーニング",
+        "tr": "Antrenman",
+        "vi": "Tập luyện",
+        "it": "Allenamento",
+        "fa": "تمرین",
+        "pl": "Trening",
+        "uk": "Тренування",
+        "nl": "Training",
+        "sv": "Träning",
+        "cs": "Cvičení",
+        "el": "Προπόνηση"
+      },
+      "body": {
+        "type": "segments",
+        "id": "seg_workout",
+        "fill": true,
+        "trailing": {
+          "type": "row",
+          "children": []
+        },
+        "selectedColor": "#C8361F",
+        "selectedTextColor": "#FFFFFF",
+        "darkSelectedColor": "#FF9A86",
+        "darkSelectedTextColor": "#10131A",
+        "segments": [
+          {
+            "label": {
+              "en": "Learn",
+              "ko": "배우기",
+              "zh": "学习",
+              "hi": "सीखें",
+              "es": "Aprender",
+              "fr": "Apprendre",
+              "ar": "تعلّم",
+              "pt": "Aprender",
+              "ru": "Учиться",
+              "de": "Lernen",
+              "ja": "学ぶ",
+              "tr": "Öğren",
+              "vi": "Học",
+              "it": "Impara",
+              "fa": "یادگیری",
+              "pl": "Nauka",
+              "uk": "Навчання",
+              "nl": "Leren",
+              "sv": "Lär dig",
+              "cs": "Učit se",
+              "el": "Μάθηση"
+            },
+            "child": {
+              "type": "column",
+              "maxWidth": 900,
+              "children": [
+                {
+                  "type": "embed",
+                  "appletId": "bodytrainer",
+                  "screen": "learn",
+                  "height": "fill"
+                }
+              ]
+            }
+          },
+          {
+            "label": {
+              "en": "Today",
+              "ko": "오늘",
+              "zh": "今天",
+              "hi": "आज",
+              "es": "Hoy",
+              "fr": "Aujourd'hui",
+              "ar": "اليوم",
+              "pt": "Hoje",
+              "ru": "Сегодня",
+              "de": "Heute",
+              "ja": "今日",
+              "tr": "Bugün",
+              "vi": "Hôm nay",
+              "it": "Oggi",
+              "fa": "امروز",
+              "pl": "Dziś",
+              "uk": "Сьогодні",
+              "nl": "Vandaag",
+              "sv": "Idag",
+              "cs": "Dnes",
+              "el": "Σήμερα"
+            },
+            "child": {
+              "type": "column",
+              "maxWidth": 900,
+              "children": [
+                {
+                  "type": "embed",
+                  "appletId": "bodytrainer",
+                  "screen": "today",
+                  "height": "fill"
+                }
+              ]
+            }
+          },
+          {
+            "label": {
+              "en": "Build",
+              "ko": "만들기",
+              "zh": "编排",
+              "hi": "बनाएँ",
+              "es": "Crear",
+              "fr": "Composer",
+              "ar": "إنشاء",
+              "pt": "Montar",
+              "ru": "Составить",
+              "de": "Erstellen",
+              "ja": "作成",
+              "tr": "Oluştur",
+              "vi": "Xây dựng",
+              "it": "Crea",
+              "fa": "ساخت",
+              "pl": "Układaj",
+              "uk": "Складання",
+              "nl": "Samenstellen",
+              "sv": "Bygg",
+              "cs": "Sestavit",
+              "el": "Δημιουργία"
+            },
+            "child": {
+              "type": "column",
+              "maxWidth": 900,
+              "children": [
+                {
+                  "type": "embed",
+                  "appletId": "bodytrainer",
+                  "screen": "build",
+                  "height": "fill"
+                }
+              ]
+            }
+          },
+          {
+            "label": {
+              "en": "This week",
+              "ko": "이번 주",
+              "zh": "本周",
+              "hi": "इस सप्ताह",
+              "es": "Esta semana",
+              "fr": "Cette semaine",
+              "ar": "هذا الأسبوع",
+              "pt": "Esta semana",
+              "ru": "Эта неделя",
+              "de": "Diese Woche",
+              "ja": "今週",
+              "tr": "Bu hafta",
+              "vi": "Tuần này",
+              "it": "Questa settimana",
+              "fa": "این هفته",
+              "pl": "Ten tydzień",
+              "uk": "Цей тиждень",
+              "nl": "Deze week",
+              "sv": "Denna vecka",
+              "cs": "Tento týden",
+              "el": "Αυτή την εβδομάδα"
+            },
+            "child": {
+              "type": "column",
+              "maxWidth": 900,
+              "children": [
+                {
+                  "type": "embed",
+                  "appletId": "bodytrainer",
+                  "screen": "week",
+                  "height": "fill"
+                }
+              ]
+            }
+          },
+          {
+            "label": {
+              "en": "History",
+              "ko": "기록",
+              "zh": "历史",
+              "hi": "इतिहास",
+              "es": "Historial",
+              "fr": "Historique",
+              "ar": "السجل",
+              "pt": "Histórico",
+              "ru": "История",
+              "de": "Verlauf",
+              "ja": "履歴",
+              "tr": "Geçmiş",
+              "vi": "Lịch sử",
+              "it": "Cronologia",
+              "fa": "تاریخچه",
+              "pl": "Historia",
+              "uk": "Історія",
+              "nl": "Geschiedenis",
+              "sv": "Historik",
+              "cs": "Historie",
+              "el": "Ιστορικό"
+            },
+            "child": {
+              "type": "column",
+              "maxWidth": 900,
+              "children": [
+                {
+                  "type": "embed",
+                  "appletId": "bodytrainer",
+                  "screen": "history",
+                  "height": "fill"
+                }
+              ]
+            }
+          },
+          {
+            "label": {
+              "en": "Settings",
+              "ko": "설정",
+              "zh": "设置",
+              "hi": "सेटिंग",
+              "es": "Ajustes",
+              "fr": "Réglages",
+              "ar": "الإعدادات",
+              "pt": "Ajustes",
+              "ru": "Настройки",
+              "de": "Einstellungen",
+              "ja": "設定",
+              "tr": "Ayarlar",
+              "vi": "Cài đặt",
+              "it": "Impostazioni",
+              "fa": "تنظیمات",
+              "pl": "Ustawienia",
+              "uk": "Налаштування",
+              "nl": "Instellingen",
+              "sv": "Inställningar",
+              "cs": "Nastavení",
+              "el": "Ρυθμίσεις"
+            },
+            "child": {
+              "type": "column",
+              "maxWidth": 900,
+              "children": [
+                {
+                  "type": "embed",
+                  "appletId": "bodytrainer",
+                  "screen": "settings",
+                  "height": "fill"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "slides",
+  "name": "Slides",
+  "category": "Productivity",
+  "description": "Write a deck and play it full screen: a slide list, six layouts and six themes, text, shapes, pictures and notes for the speaker.",
+  "icon": "slideshow",
+  "color": "#3457C9",
+  "hidden": true,
+  "store": {
+    "type": "sqflite",
+    "namespace": "isan_slides"
+  },
+  "seedVersion": "2026-12-23.slides.1",
+  "seedContent": "initial-only",
+  "simpleFileChrome": true
+}

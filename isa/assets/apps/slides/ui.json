@@ -1,0 +1,138 @@
+{
+  "app": {
+    "languages": [
+      "en",
+      "ko",
+      "zh",
+      "hi",
+      "es",
+      "fr",
+      "ar",
+      "pt",
+      "ru",
+      "de",
+      "ja",
+      "tr",
+      "vi",
+      "it",
+      "fa",
+      "pl",
+      "uk",
+      "nl",
+      "sv",
+      "cs",
+      "el"
+    ],
+    "translatable": true,
+    "title": {
+      "en": "Slides",
+      "ko": "슬라이드",
+      "zh": "幻灯片",
+      "hi": "स्लाइड",
+      "es": "Diapositivas",
+      "fr": "Diapositives",
+      "ar": "شرائح",
+      "pt": "Slides",
+      "ru": "Слайды",
+      "de": "Folien",
+      "ja": "スライド",
+      "tr": "Slaytlar",
+      "vi": "Trang chiếu",
+      "it": "Diapositive",
+      "fa": "اسلایدها",
+      "pl": "Slajdy",
+      "uk": "Слайди",
+      "nl": "Dia's",
+      "sv": "Bilder",
+      "cs": "Snímky",
+      "el": "Διαφάνειες"
+    },
+    "primaryColor": "#3457C9",
+    "intro": {
+      "purpose": {
+        "en": "Slides makes decks you write here and play full screen: a slide list, six layouts and six themes, text, shapes, pictures and notes for the speaker.",
+        "ko": "슬라이드는 여기서 쓰고 전체 화면으로 재생하는 발표 자료를 만듭니다. 슬라이드 목록, 여섯 가지 레이아웃과 테마, 글, 도형, 그림, 발표자 메모가 있습니다.",
+        "zh": "幻灯片用于在此编写并全屏播放演示文稿：幻灯片列表、六种版式和六个主题、文字、形状、图片和演讲者备注。",
+        "hi": "स्लाइड में आप प्रस्तुति लिखते हैं और पूरी स्क्रीन पर चलाते हैं: स्लाइड सूची, छह लेआउट और छह थीम, टेक्स्ट, आकृतियाँ, तस्वीरें और वक्ता के नोट्स।",
+        "es": "Diapositivas crea presentaciones que escribes aquí y muestras a pantalla completa: lista de diapositivas, seis diseños y seis temas, texto, formas, imágenes y notas para quien presenta.",
+        "fr": "Diapositives crée des présentations à écrire ici et à montrer en plein écran : liste des diapositives, six dispositions et six thèmes, texte, formes, images et notes pour l’orateur.",
+        "ar": "تنشئ الشرائح عروضًا تكتبها هنا وتعرضها بملء الشاشة: قائمة شرائح وستة تخطيطات وست سمات ونصوص وأشكال وصور وملاحظات للمتحدث.",
+        "pt": "Slides cria apresentações que você escreve aqui e mostra em tela cheia: lista de slides, seis layouts e seis temas, texto, formas, imagens e notas para quem apresenta.",
+        "ru": "Слайды — это презентации, которые вы пишете здесь и показываете на весь экран: список слайдов, шесть макетов и шесть тем, текст, фигуры, картинки и заметки докладчика.",
+        "de": "Mit Folien schreiben Sie Präsentationen und führen sie im Vollbild vor: Folienliste, sechs Layouts und sechs Designs, Text, Formen, Bilder und Notizen.",
+        "ja": "スライドでは、ここで書いて全画面で再生する資料を作れます。スライド一覧、6 種類のレイアウトとテーマ、文字、図形、画像、発表者用メモがあります。",
+        "tr": "Slaytlar, burada yazıp tam ekran oynattığınız sunular yapar: slayt listesi, altı düzen ve altı tema, metin, şekiller, resimler ve konuşmacı notları.",
+        "vi": "Trang chiếu giúp bạn soạn bài và phát toàn màn hình: danh sách trang, sáu bố cục và sáu chủ đề, chữ, hình khối, ảnh và ghi chú cho người nói.",
+        "it": "Diapositive crea presentazioni da scrivere qui e mostrare a schermo intero: elenco delle diapositive, sei layout e sei temi, testo, forme, immagini e note per chi presenta.",
+        "fa": "اسلایدها برای ساختن ارائه‌هایی است که اینجا می‌نویسید و تمام‌صفحه پخش می‌کنید: فهرست اسلاید، شش چیدمان و شش پوسته، متن، شکل، تصویر و یادداشت سخنران.",
+        "pl": "Slajdy to prezentacje, które piszesz tutaj i pokazujesz na pełnym ekranie: lista slajdów, sześć układów i sześć motywów, tekst, kształty, obrazy i notatki prelegenta.",
+        "uk": "Слайди — це презентації, які ви пишете тут і показуєте на весь екран: список слайдів, шість макетів і шість тем, текст, фігури, зображення та нотатки доповідача.",
+        "nl": "Met Dia’s maak je presentaties die je hier schrijft en schermvullend afspeelt: dialijst, zes indelingen en zes thema’s, tekst, vormen, afbeeldingen en notities voor de spreker.",
+        "sv": "Bilder gör presentationer som du skriver här och spelar upp i helskärm: bildlista, sex layouter och sex teman, text, former, bilder och anteckningar för talaren.",
+        "cs": "Snímky slouží k prezentacím, které zde píšete a přehrajete na celou obrazovku: seznam snímků, šest rozložení a šest motivů, text, tvary, obrázky a poznámky řečníka.",
+        "el": "Οι Διαφάνειες φτιάχνουν παρουσιάσεις που γράφετε εδώ και προβάλλετε σε πλήρη οθόνη: λίστα διαφανειών, έξι διατάξεις και έξι θέματα, κείμενο, σχήματα, εικόνες και σημειώσεις ομιλητή."
+      }
+    }
+  },
+  "nav": [
+    {
+      "id": "solo",
+      "label": {
+        "en": "Slides",
+        "ko": "슬라이드",
+        "zh": "幻灯片",
+        "hi": "स्लाइड",
+        "es": "Diapositivas",
+        "fr": "Diapositives",
+        "ar": "شرائح",
+        "pt": "Slides",
+        "ru": "Слайды",
+        "de": "Folien",
+        "ja": "スライド",
+        "tr": "Slaytlar",
+        "vi": "Trang chiếu",
+        "it": "Diapositive",
+        "fa": "اسلایدها",
+        "pl": "Slajdy",
+        "uk": "Слайди",
+        "nl": "Dia's",
+        "sv": "Bilder",
+        "cs": "Snímky",
+        "el": "Διαφάνειες"
+      },
+      "icon": "slideshow",
+      "screen": "solo"
+    }
+  ],
+  "screens": {
+    "solo": {
+      "title": {
+        "en": "Slides",
+        "ko": "슬라이드",
+        "zh": "幻灯片",
+        "hi": "स्लाइड",
+        "es": "Diapositivas",
+        "fr": "Diapositives",
+        "ar": "شرائح",
+        "pt": "Slides",
+        "ru": "Слайды",
+        "de": "Folien",
+        "ja": "スライド",
+        "tr": "Slaytlar",
+        "vi": "Trang chiếu",
+        "it": "Diapositive",
+        "fa": "اسلایدها",
+        "pl": "Slajdy",
+        "uk": "Слайди",
+        "nl": "Dia's",
+        "sv": "Bilder",
+        "cs": "Snímky",
+        "el": "Διαφάνειες"
+      },
+      "body": {
+        "type": "slides",
+        "fillPhone": true
+      }
+    }
+  }
+}
